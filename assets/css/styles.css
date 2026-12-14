@@ -63,6 +63,8 @@ img{max-width:100%;display:block}
 }
 .logo-mark img{
   width:100%;height:100%;object-fit:cover;display:block;
+  transform:scale(1.12);
+  transform-origin:center;
 }
 .journal-kicker{
   font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;

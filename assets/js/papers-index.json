@@ -1,0 +1,2710 @@
+[
+  {
+    "year": 2020,
+    "number": 1,
+    "id": "2020_01",
+    "title": "A review of Building Information Modeling research for green building design through building performance analysis",
+    "authors": "Chang Y-T, Hsieh S-H"
+  },
+  {
+    "year": 2020,
+    "number": 2,
+    "id": "2020_02",
+    "title": "Generating partial civil information model views using a semantic information retrieval approach",
+    "authors": "Le T, Jeong H D, Gilbert S B, Chukharev-Hudilainen E"
+  },
+  {
+    "year": 2020,
+    "number": 3,
+    "id": "2020_03",
+    "title": "Challenges and enablers of augmented reality technology for in situ walkthrough applications",
+    "authors": "Mutis I, Ambekar A"
+  },
+  {
+    "year": 2020,
+    "number": 4,
+    "id": "2020_04",
+    "title": "Rapid development of Virtual Reality based construction sequence simulations: a case study",
+    "authors": "Lucas J"
+  },
+  {
+    "year": 2020,
+    "number": 5,
+    "id": "2020_05",
+    "title": "Risk quantification using fuzzy-based Monte Carlo simulation",
+    "authors": "Moselhi O, Roghabadi M A"
+  },
+  {
+    "year": 2020,
+    "number": 6,
+    "id": "2020_06",
+    "title": "BIM: a technology acceptance model in Peru",
+    "authors": "Sanchís-Pedregosa C, Vizcarra-Aparicio J-M, Leal-Rodríguez A L"
+  },
+  {
+    "year": 2020,
+    "number": 7,
+    "id": "2020_07",
+    "title": "Integration of building service systems in architectural design",
+    "authors": "Abdelhameed W, Saputra W"
+  },
+  {
+    "year": 2020,
+    "number": 8,
+    "id": "2020_08",
+    "title": "Interpreted information exchange: implementation point of view",
+    "authors": "Ramaji I J, Memari A M"
+  },
+  {
+    "year": 2020,
+    "number": 9,
+    "id": "2020_09",
+    "title": "Reducing CRR in fast-track projects through BIM",
+    "authors": "Abdelbary M, Edkins A, Dorra E M"
+  },
+  {
+    "year": 2020,
+    "number": 10,
+    "id": "2020_10",
+    "title": "Technology acceptance model for Augmented Reality and Building Information Modeling integration in the construction industry",
+    "authors": "Elshafey A, Saar C C, Aminudin E B, Gheisari M, Usmani A"
+  },
+  {
+    "year": 2020,
+    "number": 11,
+    "id": "2020_11",
+    "title": "Comparison of 2D and 3D wall reconstruction algorithms from point cloud data for as-built BIM",
+    "authors": "Bassier M, Yousefzadeh M, Vergauwen M"
+  },
+  {
+    "year": 2020,
+    "number": 12,
+    "id": "2020_12",
+    "title": "Managing data flows in infrastructure projects - the lifecycle process model",
+    "authors": "Halttula H, Haapasalo H, Silvola R"
+  },
+  {
+    "year": 2020,
+    "number": 13,
+    "id": "2020_13",
+    "title": "Consistent management and evaluation of building models in the early design stages",
+    "authors": "Abualdenien J, Schneider-Marin P, Zahedi A, Harter H, Exner H, Steiner D, Mahan Singh M, Borrmann A, Lang W, Petzold F, König M, Geyer P, Schnellenbach-Held M"
+  },
+  {
+    "year": 2020,
+    "number": 14,
+    "id": "2020_14",
+    "title": "A design review session protocol for the implementation of immersive virtual reality in usability-focused analysis",
+    "authors": "Mastrolembo Ventura S, Castronovo F, Ciribini A L C"
+  },
+  {
+    "year": 2020,
+    "number": 15,
+    "id": "2020_15",
+    "title": "ROADELS: discrete information objects for production planning and control of road construction",
+    "authors": "Haronian E, Sacks R"
+  },
+  {
+    "year": 2020,
+    "number": 16,
+    "id": "2020_16",
+    "title": "Holistically assessing collaborative culture in the AEC industry",
+    "authors": "Sujan S F, Wynford Jones S, Kiviniemi A, Wheatcroft J M, Mwiya B"
+  },
+  {
+    "year": 2020,
+    "number": 17,
+    "id": "2020_17",
+    "title": "A bibliometric and scientometric mapping of Industry 4.0 in construction",
+    "authors": "Safura Zabidin N, Belayutham S, Che Ibrahim C K I"
+  },
+  {
+    "year": 2020,
+    "number": 18,
+    "id": "2020_18",
+    "title": "A review of augmented reality applied to underground construction",
+    "authors": "Fenais A S, Ariaratnam S T, Ayer S K, Smilovsky N"
+  },
+  {
+    "year": 2020,
+    "number": 19,
+    "id": "2020_19",
+    "title": "Change management practices for adopting new technologies in the design and construction industry",
+    "authors": "Maali O, Lines B, Smithwick J, Hurtado K, Sullivan K"
+  },
+  {
+    "year": 2020,
+    "number": 20,
+    "id": "2020_20",
+    "title": "BIM–energy simulation approach for detecting building spaces with faults and problematic behavior",
+    "authors": "Shalabi F, Turkan Y"
+  },
+  {
+    "year": 2020,
+    "number": 21,
+    "id": "2020_21",
+    "title": "Development of CNN-based visual recognition air conditioner for smart buildings",
+    "authors": "Huang Q, Hao K"
+  },
+  {
+    "year": 2020,
+    "number": 22,
+    "id": "2020_22",
+    "title": "BIM-tool development enhancing collaborative scheduling for pre-construction",
+    "authors": "Tallgren M V, Roupé M, Johansson M, Bosch-Sijtsema P"
+  },
+  {
+    "year": 2020,
+    "number": 23,
+    "id": "2020_23",
+    "title": "Swarm modelling framework to improve design support systems capabilities",
+    "authors": "Novembri G, Rossini F L"
+  },
+  {
+    "year": 2020,
+    "number": 24,
+    "id": "2020_24",
+    "title": "Construction 4.0: a survey of research trends",
+    "authors": "Perrier N, Bled A, Bourgault M, Cousin N, Danjou C, Pellerin R, Roland T"
+  },
+  {
+    "year": 2020,
+    "number": 25,
+    "id": "2020_25",
+    "title": "Enhancing construction safety management through edge computing: framework and scenarios",
+    "authors": "Chen K"
+  },
+  {
+    "year": 2020,
+    "number": 26,
+    "id": "2020_26",
+    "title": "A study of Building Information Modeling (BIM) uptake and proposed evaluation framework",
+    "authors": "Ilhan Jones B"
+  },
+  {
+    "year": 2020,
+    "number": 27,
+    "id": "2020_27",
+    "title": "Data transfer between digital models of built assets and their operation & maintenance systems",
+    "authors": "Rogage K, Greenwood D"
+  },
+  {
+    "year": 2020,
+    "number": 28,
+    "id": "2020_28",
+    "title": "Impact of a multi-media digital tool on identifying construction hazards under the UK construction design and management regulations",
+    "authors": "Hare B, Kumar B, Campbell J"
+  },
+  {
+    "year": 2020,
+    "number": 29,
+    "id": "2020_29",
+    "title": "A conceptual digital business model for construction logistics consultants, featuring a sociomaterial blockchain solution for integrated economic, material and information flows",
+    "authors": "Kifokeris D, Koch C"
+  },
+  {
+    "year": 2020,
+    "number": 30,
+    "id": "2020_30",
+    "title": "Development of BIM-based quantity takeoff for light-gauge steel wall framing systems",
+    "authors": "Khosakitchalert C, Yabuki N, Fukuda T"
+  },
+  {
+    "year": 2020,
+    "number": 31,
+    "id": "2020_31",
+    "title": "Identifying roadside objects in mobile laser scanning data using image-based point cloud segmentation",
+    "authors": "Uggla G, Horemuz M"
+  },
+  {
+    "year": 2020,
+    "number": 32,
+    "id": "2020_32",
+    "title": "Identification of information requirements for implementing Building Information Modeling based on model uses",
+    "authors": "Alshorafa R, Ergen E"
+  },
+  {
+    "year": 2021,
+    "number": 1,
+    "id": "2021_01",
+    "title": "Potential positive impacts of digitalization of construction-phase information management for project owners",
+    "authors": "Jahanger Q K, Louis J, Pestana C, Trejo D"
+  },
+  {
+    "year": 2021,
+    "number": 2,
+    "id": "2021_02",
+    "title": "Open access to Construction IT research articles – developments over the past 25 years",
+    "authors": "Björk B-C"
+  },
+  {
+    "year": 2021,
+    "number": 3,
+    "id": "2021_03",
+    "title": "BIM-based reverberation time analysis",
+    "authors": "Nik-Bakht M, Lee J, Dehkordi S H"
+  },
+  {
+    "year": 2021,
+    "number": 4,
+    "id": "2021_04",
+    "title": "Interpreted open data exchange between architectural design and structural analysis models",
+    "authors": "Sibenik G, Kovacic I"
+  },
+  {
+    "year": 2021,
+    "number": 5,
+    "id": "2021_05",
+    "title": "From BIM to digital twins: a systematic review of the evolution of intelligent building representations in the AEC-FM industry",
+    "authors": "Deng M, Menassa C C, Kamat V R"
+  },
+  {
+    "year": 2021,
+    "number": 6,
+    "id": "2021_06",
+    "title": "Trends, benefits, and barriers of unmanned aerial systems in the construction industry: a survey study in the United States",
+    "authors": "Albeaino G, Gheisari M"
+  },
+  {
+    "year": 2021,
+    "number": 7,
+    "id": "2021_07",
+    "title": "Prioritization of K-12 School Maintenance Construction Projects Using Genetic Algorithm and Dynamic Programming Models",
+    "authors": "Shehab T, Haghighat R, Sajjan K K, Balali V"
+  },
+  {
+    "year": 2021,
+    "number": 8,
+    "id": "2021_08",
+    "title": "Augmented reality for enabling un- and under-trained individuals to complete specialty construction tasks",
+    "authors": "Chalhoub J, Ayer S K, Ariaratnam S T"
+  },
+  {
+    "year": 2021,
+    "number": 9,
+    "id": "2021_09",
+    "title": "The Bimbot: mediating technology for enacting coordination in teamwork collaboration",
+    "authors": "Mutis I, Ramachadran A"
+  },
+  {
+    "year": 2021,
+    "number": 10,
+    "id": "2021_10",
+    "title": "Cybersecurity for digital twins in the built environment: current research and future directions",
+    "authors": "Alshammari K, Beach T, Rezgui Y"
+  },
+  {
+    "year": 2021,
+    "number": 11,
+    "id": "2021_11",
+    "title": "On the quality of buildings and construction projects: metrics and process dynamics",
+    "authors": "Thing Leo G, Mebarki A, Claude F, Gobin C, El Meouche R"
+  },
+  {
+    "year": 2021,
+    "number": 12,
+    "id": "2021_12",
+    "title": "Knowledge-based engineering in the context of railway design by integrating BIM, BPMN, DMN and the methodology for knowledge-based engineering applications (MOKA)",
+    "authors": "Häußler M, Borrmann A"
+  },
+  {
+    "year": 2021,
+    "number": 13,
+    "id": "2021_13",
+    "title": "Extended Technology Acceptance Model (TAM) for adoption of Information and Communications Technology (ICT) in the US Construction Industry",
+    "authors": "Sorce J, Issa R R A"
+  },
+  {
+    "year": 2021,
+    "number": 14,
+    "id": "2021_14",
+    "title": "Investigating the barriers to laser scanning implementation in building refurbishment",
+    "authors": "Uotila U, Saari A, Junnonen J-M"
+  },
+  {
+    "year": 2021,
+    "number": 15,
+    "id": "2021_15",
+    "title": "BIM Adoption Issues in Infrastructure Construction Projects: Analysis and Solutions",
+    "authors": "Pidgeon A, Dawood N"
+  },
+  {
+    "year": 2021,
+    "number": 16,
+    "id": "2021_16",
+    "title": "Virtual reality as a tool to investigate and predict occupant behaviour in the real world: the example of wayfinding",
+    "authors": "Ewart I J, Johnson H"
+  },
+  {
+    "year": 2021,
+    "number": 17,
+    "id": "2021_17",
+    "title": "Machine learning - based framework for construction delay mitigation",
+    "authors": "Sanni-Anibire M O, Zin R M, Olatunji S O"
+  },
+  {
+    "year": 2021,
+    "number": 18,
+    "id": "2021_18",
+    "title": "Improving construction safety with virtual-design construction technologies – a review",
+    "authors": "Afzal M, Shafiq M T,Jassmi H A"
+  },
+  {
+    "year": 2021,
+    "number": 19,
+    "id": "2021_19",
+    "title": "Preliminary checklist proposal for enhancing BIM-based construction project contracts",
+    "authors": "Erpay M Y, Sertyesilisik B"
+  },
+  {
+    "year": 2021,
+    "number": 20,
+    "id": "2021_20",
+    "title": "Towards the implementation of immersive technology in construction – a SWOT Analysis",
+    "authors": "Gontier J C, Wong P S P, Teo P"
+  },
+  {
+    "year": 2021,
+    "number": 21,
+    "id": "2021_21",
+    "title": "Maturity-based mapping of technology and method innovation in off-site construction: conceptual frameworks",
+    "authors": "Suliman A, Rankin J"
+  },
+  {
+    "year": 2021,
+    "number": 22,
+    "id": "2021_22",
+    "title": "Multi-scale Information Retrieval for BIM using Hierarchical Structure Modelling and Natural Language Processing",
+    "authors": "Wang J, Gao X, Zhou X, Xie Q"
+  },
+  {
+    "year": 2021,
+    "number": 23,
+    "id": "2021_23",
+    "title": "Using Building Information & Energy Modelling for Energy Efficient Designs",
+    "authors": "Watfa M K, Hawash A E, Jaafar K"
+  },
+  {
+    "year": 2021,
+    "number": 24,
+    "id": "2021_24",
+    "title": "Potentials of Augmented Reality in a BIM based building submission process",
+    "authors": "Schranz C, Urban H, Gerger A"
+  },
+  {
+    "year": 2021,
+    "number": 25,
+    "id": "2021_25",
+    "title": "Information and Communication Technologies applied to intelligent buildings: a review",
+    "authors": "Parisi F, Fanti M P, Mangini A M"
+  },
+  {
+    "year": 2021,
+    "number": 26,
+    "id": "2021_26",
+    "title": "A socio-technical intervention in BIM projects – an experimental study in global virtual teams",
+    "authors": "Anderson A, Ramalingam S"
+  },
+  {
+    "year": 2021,
+    "number": 27,
+    "id": "2021_27",
+    "title": "Towards next generation cyber-physical systems and digital twins for construction",
+    "authors": "Akanmu A A, Anumba C J, Ogunseiju O O"
+  },
+  {
+    "year": 2021,
+    "number": 28,
+    "id": "2021_28",
+    "title": "Construction 4.0: what we know and where we are headed?",
+    "authors": "Karmakar A, Delhi V S K"
+  },
+  {
+    "year": 2021,
+    "number": 29,
+    "id": "2021_29",
+    "title": "Ontology-based approach to data exchanges for robot navigation on construction sites",
+    "authors": "Karimi S, Iordanova I, St-Onge D"
+  },
+  {
+    "year": 2021,
+    "number": 30,
+    "id": "2021_30",
+    "title": "A semantic common model for product data in the water industry",
+    "authors": "Alani Y, Dawood N, Patacas J, Rodriguez S, Dawood H"
+  },
+  {
+    "year": 2021,
+    "number": 31,
+    "id": "2021_31",
+    "title": "A hierarchical machine learning framework for the identification of automated construction",
+    "authors": "Harichandran A, Raphael B, Mukherjee A"
+  },
+  {
+    "year": 2021,
+    "number": 32,
+    "id": "2021_32",
+    "title": "Scanning and data capturing for BIM-supported resources assessment: a case study",
+    "authors": "Kovacic I, Honic M"
+  },
+  {
+    "year": 2021,
+    "number": 33,
+    "id": "2021_33",
+    "title": "SPECIAL ISSUE EDITORIAL: Next Generation ICTs - How distant is ubiquitous computing?",
+    "authors": "Ruikar K, Kotecha K, Sandbhor S, Thomas A"
+  },
+  {
+    "year": 2021,
+    "number": 34,
+    "id": "2021_34",
+    "title": "Implementing BIM for conventional tunnels - a proposed methodology and case study",
+    "authors": "Mitelman A, Gurevich U"
+  },
+  {
+    "year": 2021,
+    "number": 35,
+    "id": "2021_35",
+    "title": "Defining work-zones for resource allocation in Hong Kong public housing project construction using heuristic rules and operations simulation",
+    "authors": "Lin Z, Siu F, Chan D, Lau D"
+  },
+  {
+    "year": 2021,
+    "number": 36,
+    "id": "2021_36",
+    "title": "Automated optimum visualization system for construction drawing reading",
+    "authors": "Swanborough J, Kim M-K, Agapaki E, Brilakis I"
+  },
+  {
+    "year": 2021,
+    "number": 37,
+    "id": "2021_37",
+    "title": "EDITORIAL: Information technologies for smart city development (CIB World Building Congress 2019 special issue)",
+    "authors": "Siu F, Chi H-L, Wei H-h & Kim M"
+  },
+  {
+    "year": 2021,
+    "number": 38,
+    "id": "2021_38",
+    "title": "Information culture as a valuable element of strategic information management",
+    "authors": "Akinyemi A, Erdogan B, Bosché F, O’Neil D"
+  },
+  {
+    "year": 2021,
+    "number": 39,
+    "id": "2021_39",
+    "title": "Contextualizing benefits and limitations reported for augmented reality in construction research",
+    "authors": "El Asmar PG, Chalhoub J, Ayer SK, Abdallah AS"
+  },
+  {
+    "year": 2021,
+    "number": 40,
+    "id": "2021_40",
+    "title": "Significance of a software interoperability matrix for architectural engineering and construction industry",
+    "authors": "Kalutara P, London K, Taylor C"
+  },
+  {
+    "year": 2021,
+    "number": 41,
+    "id": "2021_41",
+    "title": "Special issue editorial - Construction 4.0: Established and emerging digital technologies within the construction industry",
+    "authors": "Dawood N, Rahimian F P"
+  },
+  {
+    "year": 2021,
+    "number": 42,
+    "id": "2021_42",
+    "title": "4D modelling using virtual collaborative planning and scheduling",
+    "authors": "Tallgren M V, Roupé M, Johansson M"
+  },
+  {
+    "year": 2021,
+    "number": 43,
+    "id": "2021_43",
+    "title": "Bridging the gap between theory and practice for adopting meaningful collaborative BIM processes in infrastructure projects, utilising multi-criteria decision making (MCDM)",
+    "authors": "Pidgeon A, Dawood N"
+  },
+  {
+    "year": 2021,
+    "number": 44,
+    "id": "2021_44",
+    "title": "Challenges faced by the adoption of big data in the Dominican Republic construction industry: an empirical study",
+    "authors": "Reyes-Veras p F, Renukappa S, Suresh S"
+  },
+  {
+    "year": 2021,
+    "number": 45,
+    "id": "2021_45",
+    "title": "A digital twin uses classification system for urban planning & city infrastructure management",
+    "authors": "Al-Sehrawy R, Kumar B, Watson R"
+  },
+  {
+    "year": 2021,
+    "number": 46,
+    "id": "2021_46",
+    "title": "Mixed reality based environment for learning sensing technology applications in construction",
+    "authors": "Ogunseiju O O, Akanmu A A, Bairaktarova D"
+  },
+  {
+    "year": 2021,
+    "number": 47,
+    "id": "2021_47",
+    "title": "Using immersive video technology for construction management content delivery: a pilot study",
+    "authors": "Shojaei A, Rokooei S, Mahdavian A, Carson L, Ford G"
+  },
+  {
+    "year": 2021,
+    "number": 48,
+    "id": "2021_48",
+    "title": "Feasibility of implementing IPD approach for infrastructure projects in developing countries",
+    "authors": "Khanna M, Elghaish F, McIlwaine S, Brooks T"
+  },
+  {
+    "year": 2021,
+    "number": 49,
+    "id": "2021_49",
+    "title": "Integrated Project Delivery with BIM: A Methodical Approach Within the UK Consulting Sector",
+    "authors": "Dalui P, Elghaish F, Brooks T, McIlwaine S"
+  },
+  {
+    "year": 2021,
+    "number": 50,
+    "id": "2021_50",
+    "title": "Assessment of a passive wearable robot for reducing low back disorders during rebar work",
+    "authors": "Gonsalves N J, Ogunseiju O R, Akanmu A A, Nnaji C A"
+  },
+  {
+    "year": 2021,
+    "number": 51,
+    "id": "2021_51",
+    "title": "The effectiveness of web-based technology platforms in facilitating construction project collaboration: a qualitative analysis of 1,152 user reviews",
+    "authors": "Chowdhury M, Hosseini M R, Martek I, Edwards D J, Wang J"
+  },
+  {
+    "year": 2021,
+    "number": 52,
+    "id": "2021_52",
+    "title": "Modelling the key enablers of organizational building information modelling (BIM) implementation: An interpretive structural modelling (ISM) approach",
+    "authors": "Abbasnejad B, Nepal M P, Mirhosseini S A, Moud H I, Ahankoob A"
+  },
+  {
+    "year": 2021,
+    "number": 53,
+    "id": "2021_53",
+    "title": "Application of BIM for structural engineering: a case study using Revit and customary structural analysis and design software",
+    "authors": "Habte B, Guyo E"
+  },
+  {
+    "year": 2021,
+    "number": 54,
+    "id": "2021_54",
+    "title": "BIM aided information and visualization repository for managing construction delay claims",
+    "authors": "Ali B, Zahoor H, Aibinu A, Nasir A R, Tariq A, Imran U, Khan R M"
+  },
+  {
+    "year": 2021,
+    "number": 55,
+    "id": "2021_55",
+    "title": "Exploration of practitioner experiences of flexibility and transparency to improve BIM-based model checking systems",
+    "authors": "Gade P N, Svidt K"
+  },
+  {
+    "year": 2022,
+    "number": 1,
+    "id": "2022_01",
+    "title": "BIM-enabled learning for building systems and technology",
+    "authors": "Meterelliyöz M Ü, Önder O"
+  },
+  {
+    "year": 2022,
+    "number": 2,
+    "id": "2022_02",
+    "title": "VERBUM – virtual enhanced reality for building modelling (virtual technical tour in digital twins for building conservation)",
+    "authors": "Bruno S, Scioti A, Pierucci A, Rubino R, Di Noia T, Fatiguso F"
+  },
+  {
+    "year": 2022,
+    "number": 3,
+    "id": "2022_03",
+    "title": "Implementing virtual reality - building information modeling in the construction management curriculum",
+    "authors": "Ghanem S Y"
+  },
+  {
+    "year": 2022,
+    "number": 4,
+    "id": "2022_04",
+    "title": "Construction schedule risk analysis – a hybrid machine learning approach",
+    "authors": "Fitzsimmons J P, Lu R, Hong Y, Brilakis I"
+  },
+  {
+    "year": 2022,
+    "number": 5,
+    "id": "2022_05",
+    "title": "Construction safety ontology development and alignment with industry foundation classes (IFC)",
+    "authors": "Farghaly K, Soman R K, Collinge W, Mosleh M H, Manu P, Cheung C M"
+  },
+  {
+    "year": 2022,
+    "number": 6,
+    "id": "2022_06",
+    "title": "Integration strategies for advanced construction technologies in the US AECO industry",
+    "authors": "Blinn N, Issa R R A"
+  },
+  {
+    "year": 2022,
+    "number": 7,
+    "id": "2022_07",
+    "title": "A simulation-based statistical method for planning modular construction manufacturing",
+    "authors": "Bhatia A P S, Han SH, Moselhi O"
+  },
+  {
+    "year": 2022,
+    "number": 8,
+    "id": "2022_08",
+    "title": "A review of digital twin applications in construction",
+    "authors": "Madubuike O C, Anumba C J, Khallaf R"
+  },
+  {
+    "year": 2022,
+    "number": 9,
+    "id": "2022_09",
+    "title": "Real-time pipe system installation schedule generation and optimization using artificial intelligence and heuristic techniques",
+    "authors": "Singh J, Anumba C J"
+  },
+  {
+    "year": 2022,
+    "number": 10,
+    "id": "2022_10",
+    "title": "Update approaches and methods for digital building models – literature review",
+    "authors": "Hellmuth R"
+  },
+  {
+    "year": 2022,
+    "number": 11,
+    "id": "2022_11",
+    "title": "A framework for architecture and structural engineering collaboration in BIM projects through structural optimization",
+    "authors": "Carmo C S T, Sotelino E D"
+  },
+  {
+    "year": 2022,
+    "number": 12,
+    "id": "2022_12",
+    "title": "Smart construction scheduling monitoring using YOLOv3-based activity detection and classification",
+    "authors": "Bhokare S, Goyal L, Ren R, Zhang J"
+  },
+  {
+    "year": 2022,
+    "number": 13,
+    "id": "2022_13",
+    "title": "Evaluating the use of virtual reality for maintainability-focused design reviews",
+    "authors": "Bhonde D, Zadeh P, Staub-French S"
+  },
+  {
+    "year": 2022,
+    "number": 14,
+    "id": "2022_14",
+    "title": "Unmanned aerial vehicles as educational technology systems in construction engineering education",
+    "authors": "Mutis I, Antonenko P"
+  },
+  {
+    "year": 2022,
+    "number": 15,
+    "id": "2022_15",
+    "title": "How pipefitters obtain visual information from construction assembly drawings",
+    "authors": "Sears M, Alruwaythi O, Goodrum P M"
+  },
+  {
+    "year": 2022,
+    "number": 16,
+    "id": "2022_16",
+    "title": "Interoperability in AECO and the oil & gas sectors: object-based standards and systems",
+    "authors": "Doe R, Kaur K, Selway M, Stumptner M"
+  },
+  {
+    "year": 2022,
+    "number": 17,
+    "id": "2022_17",
+    "title": "Object-centred automated compliance checking: a novel, bottom-up approach",
+    "authors": "Doukari O, Greenwood D, Rogage K, Kassem M"
+  },
+  {
+    "year": 2022,
+    "number": 18,
+    "id": "2022_18",
+    "title": "Levels of detail, development, definition, and information need: a critical literature review",
+    "authors": "Abualdenien J, Borrmann A"
+  },
+  {
+    "year": 2022,
+    "number": 19,
+    "id": "2022_19",
+    "title": "Towards efficient BIM use of geotechnical data from geotechnical investigations",
+    "authors": "El Sibaii M, Granja J, Bidarra L, Azenha M"
+  },
+  {
+    "year": 2022,
+    "number": 20,
+    "id": "2022_20",
+    "title": "Connecting research on semantic enrichment of BIM - review of approaches, methods and possible applications",
+    "authors": "Bloch T"
+  },
+  {
+    "year": 2022,
+    "number": 21,
+    "id": "2022_21",
+    "title": "Digitalization and automation in construction project’s life-cycle: a review",
+    "authors": "Begić H, Galić M, Dolaček-Alduk Z"
+  },
+  {
+    "year": 2022,
+    "number": 22,
+    "id": "2022_22",
+    "title": "Rateworkspace: BIM integrated post-occupancy evaluation system for office buildings",
+    "authors": "Artan D, Ergen E, Kula B, Guven G"
+  },
+  {
+    "year": 2022,
+    "number": 23,
+    "id": "2022_23",
+    "title": "Laser scanning for BIM",
+    "authors": "Valero E, Bosché F, Bueno M"
+  },
+  {
+    "year": 2022,
+    "number": 24,
+    "id": "2022_24",
+    "title": "The compatibility of existing BIM maturity models with lean construction and integrated project delivery",
+    "authors": "Rashidian S, Drogemuller R, Omrani S"
+  },
+  {
+    "year": 2022,
+    "number": 25,
+    "id": "2022_25",
+    "title": "Social extended reality—use case entities on property life cycle",
+    "authors": "Lounakoski M, Puhto J, Jalo H, Torro O, Pirkkalainen H"
+  },
+  {
+    "year": 2022,
+    "number": 26,
+    "id": "2022_26",
+    "title": "Implementation framework to facilitate digitalization of construction-phase information management by project owners",
+    "authors": "Jahanger Q K, Louis J, Trejo D"
+  },
+  {
+    "year": 2022,
+    "number": 27,
+    "id": "2022_27",
+    "title": "Integrating building and context information for automated zoning code checking: a review",
+    "authors": "Demir Altıntaş Y, İlal M E"
+  },
+  {
+    "year": 2022,
+    "number": 28,
+    "id": "2022_28",
+    "title": "Construction cybersecurity and critical infrastructure protection: new horizons for Construction 4.0",
+    "authors": "García de Soto B, Georgescu A, Mantha B, Turk Ž, Maciel A, Sonkor M S"
+  },
+  {
+    "year": 2022,
+    "number": 29,
+    "id": "2022_29",
+    "title": "Conceptual estimation of construction duration and cost of public highway projects",
+    "authors": "Mohamed B, Moselhi O"
+  },
+  {
+    "year": 2022,
+    "number": 30,
+    "id": "2022_30",
+    "title": "Adoption of digital technologies for asset management in construction projects",
+    "authors": "Attencia G, Mattos C"
+  },
+  {
+    "year": 2022,
+    "number": 31,
+    "id": "2022_31",
+    "title": "An earned-value-analysis (EVA)-based project control framework in large-scale scaffolding projects using linear regression modeling",
+    "authors": "Lei Z, Hu Y, Hua J, Marton B, Goldberg P, Marton N"
+  },
+  {
+    "year": 2022,
+    "number": 32,
+    "id": "2022_32",
+    "title": "An integrated RFID–UWB method for indoor localization of materials in construction",
+    "authors": "Bardareh H, Moselhi O"
+  },
+  {
+    "year": 2022,
+    "number": 33,
+    "id": "2022_33",
+    "title": "An investigation of concepts for the specification of graphical exchange information requirements in building information modelling",
+    "authors": "Piazzi M A, Feng H, Kassem M"
+  },
+  {
+    "year": 2022,
+    "number": 34,
+    "id": "2022_34",
+    "title": "Keystone players in collaborative building information modeling — form of contribution in Japanese large-scale projects",
+    "authors": "Ishizawa T"
+  },
+  {
+    "year": 2022,
+    "number": 35,
+    "id": "2022_35",
+    "title": "Implementation of virtual reality in construction education: a content-analysis based literature review",
+    "authors": "Mastrolembo Ventura S, Castronovo F, Nikolić D, Ciribini A L C"
+  },
+  {
+    "year": 2022,
+    "number": 36,
+    "id": "2022_36",
+    "title": "Application of machine learning to limited datasets: prediction of project success",
+    "authors": "Bang S, Aarvold M O, Hartvig W J, Olsson N O E, Rauzy A"
+  },
+  {
+    "year": 2022,
+    "number": 37,
+    "id": "2022_37",
+    "title": "BIM-based design decisions documentation using design episodes, explanation tags, and constraints",
+    "authors": "Zahedi A, Abualdenien J, Petzold F, Borrmann A"
+  },
+  {
+    "year": 2022,
+    "number": 38,
+    "id": "2022_38",
+    "title": "Status quo and challenges and future development of fire emergency evacuation research and application in built environment",
+    "authors": "Jiang A, Mo Y, Kalasapudi V S"
+  },
+  {
+    "year": 2022,
+    "number": 39,
+    "id": "2022_39",
+    "title": "Evaluation of Metro Lines with Swarm Intelligence Approach",
+    "authors": "Kaynarkaya S, Çağdaş G"
+  },
+  {
+    "year": 2022,
+    "number": 40,
+    "id": "2022_40",
+    "title": "Automated route planning for construction site utilizing Building Information Modeling",
+    "authors": "Karmakar A, Singh A R, Kumar Delhi V S"
+  },
+  {
+    "year": 2022,
+    "number": 41,
+    "id": "2022_41",
+    "title": "Cyber attack risks to construction data management in the fourth industrial revolution era: a case of Gauteng province, South Africa",
+    "authors": "Tanga O, Akinradewo O, Aigbavboa C, Thwala D"
+  },
+  {
+    "year": 2022,
+    "number": 42,
+    "id": "2022_42",
+    "title": "Acceptance of contemporary technologies for cost management of construction projects",
+    "authors": "Igwe U S, Mohamed S F, Azwarie M B M D, Ugulu R A, Ajayi O"
+  },
+  {
+    "year": 2022,
+    "number": 43,
+    "id": "2022_43",
+    "title": "Artificial intelligence in construction asset management: a review of present status, challenges and future opportunities",
+    "authors": "Rampini L, Cecconi F R"
+  },
+  {
+    "year": 2022,
+    "number": 44,
+    "id": "2022_44",
+    "title": "Technology acceptance model for Building Information Modelling Based Virtual Reality (BIM-VR) in cost estimation",
+    "authors": "Lee M, Chai C, Xiong Y, Gui H"
+  },
+  {
+    "year": 2022,
+    "number": 45,
+    "id": "2022_45",
+    "title": "Machine learning-based automated classification of worker-reported safety reports in construction",
+    "authors": "Bugalia N, Tarani V, Kedia J, Gadekar H"
+  },
+  {
+    "year": 2022,
+    "number": 46,
+    "id": "2022_46",
+    "title": "Recognition of the condition of construction materials using small datasets and handcrafted features",
+    "authors": "Mengiste E, de Soto B G, Hartmann T"
+  },
+  {
+    "year": 2022,
+    "number": 47,
+    "id": "2022_47",
+    "title": "An analysis of blockchain technology and smart contracts for Building Information Modeling",
+    "authors": "Chung I B, Caldas C, Leite F"
+  },
+  {
+    "year": 2022,
+    "number": 48,
+    "id": "2022_48",
+    "title": "Adapting the 3S-model for investigating trust in arc solutions in the Danish construction industry",
+    "authors": "Lehoczky D, Garcia D, Gade P N"
+  },
+  {
+    "year": 2022,
+    "number": 49,
+    "id": "2022_49",
+    "title": "A framework for considering the use of computational design technologies in the built environment design process",
+    "authors": "Chen K W, Janssen P, Aviv D, Ninsalam Y, Meggers F"
+  },
+  {
+    "year": 2022,
+    "number": 50,
+    "id": "2022_50",
+    "title": "Hybrid feature selection framework for predicting bridge deck conditions",
+    "authors": "Omar A, Moselhi O"
+  },
+  {
+    "year": 2022,
+    "number": 51,
+    "id": "2022_51",
+    "title": "Recognising diversity of data management approaches towards lifecycle costing through personas",
+    "authors": "Saridaki M, Haugbølle K"
+  },
+  {
+    "year": 2022,
+    "number": 52,
+    "id": "2022_52",
+    "title": "Building Information Modelling in quantity surveying practices: current state and future challenges in Hong Kong",
+    "authors": "Keung C C W, Yiu T W, Feng Z"
+  },
+  {
+    "year": 2022,
+    "number": 53,
+    "id": "2022_53",
+    "title": "Towards an improved framework for enterprise BIM: the role of ISO 19650",
+    "authors": "Godager B, Mohn K, Merschbrock C, Klakegg O J, Huang L"
+  },
+  {
+    "year": 2023,
+    "number": 1,
+    "id": "2023_01",
+    "title": "Invariant Signature, Logic Reasoning, and Semantic Natural Language Processing (NLP)-Based Automated Building Code Compliance Checking (I-SNACC) Framework",
+    "authors": "Wu J, Xue X, Zhang J"
+  },
+  {
+    "year": 2023,
+    "number": 2,
+    "id": "2023_02",
+    "title": "How typical is your project? The need for a no-model approach for information management in AEC",
+    "authors": "El-Diraby T E"
+  },
+  {
+    "year": 2023,
+    "number": 3,
+    "id": "2023_03",
+    "title": "A systematic review of technology acceptance models and theories in construction research",
+    "authors": "Nnaji C, Okpala I, Awolusi I, Gambatese J"
+  },
+  {
+    "year": 2023,
+    "number": 4,
+    "id": "2023_04",
+    "title": "Measuring the impacts of AR HMD on users’ situation awareness during wood frame assembly tasks",
+    "authors": "Qin Y, Bloomquist E, Bulbul T, Gabbard J"
+  },
+  {
+    "year": 2023,
+    "number": 5,
+    "id": "2023_05",
+    "title": "Drivers and barriers to digitalisation: a cross-analysis of the views of designers and builders in the construction industry",
+    "authors": "Perera S, Jin X, Samaratunga M, Gunasekara K"
+  },
+  {
+    "year": 2023,
+    "number": 6,
+    "id": "2023_06",
+    "title": "A tool-based system architecture for a digital twin: a case study in a healthcare facility",
+    "authors": "Harode A, Thabet W, Dongre P"
+  },
+  {
+    "year": 2023,
+    "number": 7,
+    "id": "2023_07",
+    "title": "Video analysis for tower crane production rate estimation",
+    "authors": "Elgendi E-B O, Shawki K M, Ashraf Mohy A"
+  },
+  {
+    "year": 2023,
+    "number": 8,
+    "id": "2023_08",
+    "title": "Strategies for digital transformation in construction projects: stakeholders&#x27; perceptions and actor dynamics for Industry 4.0",
+    "authors": "Dolla T, Jain K, Kumar Delhi V S"
+  },
+  {
+    "year": 2023,
+    "number": 9,
+    "id": "2023_09",
+    "title": "Computer Vision Applications In Construction And Asset Management Phases: A Literature Review",
+    "authors": "Jiang Z, Messner J I"
+  },
+  {
+    "year": 2023,
+    "number": 10,
+    "id": "2023_10",
+    "title": "A System for Developing and Evaluating Fire Extinguisher Plans of Construction Projects in Virtual Environments",
+    "authors": "Tongthong T, Nyimin T, Peansupap V"
+  },
+  {
+    "year": 2023,
+    "number": 11,
+    "id": "2023_11",
+    "title": "An Ontology-Based Cost Estimation for Offsite Construction",
+    "authors": "Vakaj E, Cheung F, Cao J, Tawil A-R H, Patlakas P"
+  },
+  {
+    "year": 2023,
+    "number": 12,
+    "id": "2023_12",
+    "title": "A BIM-based Techno-Economic Framework and Tool for Evaluating and Comparing Building Renovation Strategies",
+    "authors": "Doukari O, Scoditti E, Kassem M, Greenwood D"
+  },
+  {
+    "year": 2023,
+    "number": 13,
+    "id": "2023_13",
+    "title": "Leveraging Natural Language Processing for Automated Information Inquiry from Building Information Models",
+    "authors": "Nabavi A, Ramaji I, Sadeghi N, Anderson A"
+  },
+  {
+    "year": 2023,
+    "number": 14,
+    "id": "2023_14",
+    "title": "Information and Communication Technology Applications in Construction Organizations: a Scientometric Review",
+    "authors": "Eliwa H K, Jelodar M B, Poshdar M, Yi W"
+  },
+  {
+    "year": 2023,
+    "number": 15,
+    "id": "2023_15",
+    "title": "A Systematic Approach To Investigate BIM Implementation in Turkish Construction Industry",
+    "authors": "Karacigan A, Ozorhon B, Caglayan S"
+  },
+  {
+    "year": 2023,
+    "number": 16,
+    "id": "2023_16",
+    "title": "BIM model to support O&M tasks",
+    "authors": "Carvalho A T, Calejo R, Santos J, Maia L"
+  },
+  {
+    "year": 2023,
+    "number": 17,
+    "id": "2023_17",
+    "title": "Reducing Reinforced Concrete Materials Waste in Construction Projects Using Building Information Modeling in Egypt",
+    "authors": "Hosny S, Ibrahim A H, Nabil Y"
+  },
+  {
+    "year": 2023,
+    "number": 18,
+    "id": "2023_18",
+    "title": "Machine learning approaches to determining truck type from bridge loading response",
+    "authors": "Wang Y, Flood I"
+  },
+  {
+    "year": 2023,
+    "number": 19,
+    "id": "2023_19",
+    "title": "Automated translation from domain knowledge to software model: EXCEL2UML in the tunneling domain",
+    "authors": "Paskaleva G, Mazak-Huemer A, Villeneuve M, Waldhart J"
+  },
+  {
+    "year": 2023,
+    "number": 20,
+    "id": "2023_20",
+    "title": "Digital transformation in construction – a review",
+    "authors": "Samuelson O, Stehn L"
+  },
+  {
+    "year": 2023,
+    "number": 21,
+    "id": "2023_21",
+    "title": "A Systematic Literature Review on 360° Panoramic Applications in Architecture, Engineering, and Construction (AEC) Industry",
+    "authors": "Shinde Y, Lee K, Kiper B, Simpson M, Hasanzadeh S"
+  },
+  {
+    "year": 2023,
+    "number": 22,
+    "id": "2023_22",
+    "title": "Road modelling for infrastructure management – the efficient use of geographic information systems",
+    "authors": "Pavard A, Dony A, Bordin P"
+  },
+  {
+    "year": 2023,
+    "number": 23,
+    "id": "2023_23",
+    "title": "Relevance of deep sequence models for recognising automated construction activities: a case study on a low-rise construction system",
+    "authors": "Harichandran A, Raphael B, Mukherjee A"
+  },
+  {
+    "year": 2023,
+    "number": 24,
+    "id": "2023_24",
+    "title": "Sensing technologies in construction engineering education: industry experiences and expectations",
+    "authors": "Ogunseiju O, Gonsalves N, Akanmu A, Bairaktarova D, Agee P, Asfari K"
+  },
+  {
+    "year": 2023,
+    "number": 25,
+    "id": "2023_25",
+    "title": "Overview of BIM contributions in the construction phase: review and bibliometric analysis",
+    "authors": "Toyin J O, Mewomo M C"
+  },
+  {
+    "year": 2023,
+    "number": 26,
+    "id": "2023_26",
+    "title": "SPECIAL ISSUE EDITORIAL: The future of construction in the context of digital transformation (CONVR 2022)",
+    "authors": "Park C, Dawood N, Rahimian F P, Pedro A"
+  },
+  {
+    "year": 2023,
+    "number": 27,
+    "id": "2023_27",
+    "title": "Total BIM on the construction site: a dynamic single source of information",
+    "authors": "Disney O, Roupé M, Johansson M, Ris J, Höglin P"
+  },
+  {
+    "year": 2023,
+    "number": 28,
+    "id": "2023_28",
+    "title": "ENERGYSIM: techniques for advancing building energy education through immersive virtual reality (VR) simulation",
+    "authors": "Anifowose H, Alhazzaa K, Dixit M"
+  },
+  {
+    "year": 2023,
+    "number": 29,
+    "id": "2023_29",
+    "title": "A case study towards assessing the impact of mixed reality-based inspection and resolution of MEP issues during construction",
+    "authors": "Girgin S, Fruchter R, Fischer M"
+  },
+  {
+    "year": 2023,
+    "number": 30,
+    "id": "2023_30",
+    "title": "Utilizing augmented reality for the assembly and disassembly of panelized construction",
+    "authors": "Yogeeswaran K, Chen Q, García de Soto B"
+  },
+  {
+    "year": 2023,
+    "number": 31,
+    "id": "2023_31",
+    "title": "Operations, IT, and construction time orientations and the challenges of implementing IOT",
+    "authors": "Dossick C S, Snider M, Osburn L"
+  },
+  {
+    "year": 2023,
+    "number": 32,
+    "id": "2023_32",
+    "title": "Construction management in space: explore solution space of optimal schedule and cost estimate",
+    "authors": "Nagatoishi M, Fruchter R"
+  },
+  {
+    "year": 2023,
+    "number": 33,
+    "id": "2023_33",
+    "title": "Machine learning-based energy use prediction for the smart building energy management system",
+    "authors": "Sari M, Berawi M A, Zagloel T Y, Madyaningarum N, Miraj P, Pranoto A R, Susantono B, Woodhead R"
+  },
+  {
+    "year": 2023,
+    "number": 34,
+    "id": "2023_34",
+    "title": "Evolution of BIM: epistemology, genesis and division into periods",
+    "authors": "Borkowski A S"
+  },
+  {
+    "year": 2023,
+    "number": 35,
+    "id": "2023_35",
+    "title": "Potential for synergetic integration of Building Information Modelling, Blockchain and Supply Chain Management in construction industry",
+    "authors": "Selvanesan H, Satanarachchi N"
+  },
+  {
+    "year": 2023,
+    "number": 36,
+    "id": "2023_36",
+    "title": "Virtual site visits in Construction Management education: A practical alternative to physical site visits",
+    "authors": "Shojaei A, Ly R, Rokooei S, Mahdavian A, Al-Bayati A"
+  },
+  {
+    "year": 2023,
+    "number": 37,
+    "id": "2023_37",
+    "title": "Blockchain and City Information Modeling (CIM): A New Approach of Transparency and Efficiency",
+    "authors": "Lawal O, Nawari N O"
+  },
+  {
+    "year": 2023,
+    "number": 38,
+    "id": "2023_38",
+    "title": "RETRACTED: Vision-based tracking method of nighttime construction workers by integrating YOLOv5 and Deepsort",
+    "authors": ""
+  },
+  {
+    "year": 2023,
+    "number": 39,
+    "id": "2023_39",
+    "title": "Mitigating product data management challenges in the wooden single-family house industry",
+    "authors": "Vestin A, Säfsten K, Popovic D"
+  },
+  {
+    "year": 2023,
+    "number": 40,
+    "id": "2023_40",
+    "title": "Semi-automatic 3D crack map generation and width evaluation for structural monitoring of reinforced concrete structures",
+    "authors": "Merkle D, Solass J, Schmitt A, Rosin J, Reiterer A, Stolz A"
+  },
+  {
+    "year": 2023,
+    "number": 41,
+    "id": "2023_41",
+    "title": "A parametric approach towards semi-automated 3D as-built modeling",
+    "authors": "Lee Y-C, Ma J W, Leite F"
+  },
+  {
+    "year": 2024,
+    "number": 1,
+    "id": "2024_01",
+    "title": "Improving Learners’ Self-Efficacy in Performing Design Reviews with Virtual Reality",
+    "authors": "Castronovo, RazaviAlavi SR, Rodriguez PM"
+  },
+  {
+    "year": 2024,
+    "number": 2,
+    "id": "2024_02",
+    "title": "Construction 4.0: A comparative analysis of research and practice",
+    "authors": "Perrier N, First A B, Bourgault M, Cousin N, Danjou C, Pellerin R, Roland T"
+  },
+  {
+    "year": 2024,
+    "number": 3,
+    "id": "2024_03",
+    "title": "Novel framework for BIM interoperability for sustainability and green buildings - an application for concrete structures",
+    "authors": "Muller M F, Esmanioto F, Huber N, Loures E F R, Canciglieri Junior O, Costin A"
+  },
+  {
+    "year": 2024,
+    "number": 4,
+    "id": "2024_04",
+    "title": "Probabilistic forecasting of construction labor productivity metrics",
+    "authors": "Jacobsen E L, Teizer J, Wandahl S, Brilakis I"
+  },
+  {
+    "year": 2024,
+    "number": 5,
+    "id": "2024_05",
+    "title": "Optimization and evaluation of a neural network based policy for real-time control of construction factory processes",
+    "authors": "Zhou X, Flood I"
+  },
+  {
+    "year": 2024,
+    "number": 6,
+    "id": "2024_06",
+    "title": "Influence of pre-processing methods on the automatic priority prediction of native-language end-users’ maintenance requests through machine learning methods",
+    "authors": "D’Orazio M, Bernardini G, Di Giuseppe E"
+  },
+  {
+    "year": 2024,
+    "number": 7,
+    "id": "2024_07",
+    "title": "Integration of BIM data and real-time game engine applications: Case studies in construction safety management",
+    "authors": "Zaman A A U, Abdelaty A, Sobuz M H R"
+  },
+  {
+    "year": 2024,
+    "number": 8,
+    "id": "2024_08",
+    "title": "A review of drivers and barriers of Digital Twin adoption in building project development processes",
+    "authors": "Jahangir M F, Schultz C P L, Kamari A"
+  },
+  {
+    "year": 2024,
+    "number": 9,
+    "id": "2024_09",
+    "title": "Application of Construction 4.0 Technologies: Empirical Findings from the Turkish Construction Industry",
+    "authors": "Turkyilmaz A H, Polat G, Gurkan A"
+  },
+  {
+    "year": 2024,
+    "number": 10,
+    "id": "2024_10",
+    "title": "A categorical approach for defining digital twins in the AECO industry",
+    "authors": "Ghorbani A, Messner J"
+  },
+  {
+    "year": 2024,
+    "number": 11,
+    "id": "2024_11",
+    "title": "A distributed collaborative platform for multi-stakeholder multi-level management of renovation projects",
+    "authors": "Doukari O, Kassem M, Greenwood D"
+  },
+  {
+    "year": 2024,
+    "number": 12,
+    "id": "2024_12",
+    "title": "Analyzing the added value of common data environments for organizational and project performance of BIM-based projects",
+    "authors": "Seyis S, Özkan S"
+  },
+  {
+    "year": 2024,
+    "number": 13,
+    "id": "2024_13",
+    "title": "Integrating Domain Knowledge with Deep Learning Model for Automated Worker Activity Classification in mobile work zone",
+    "authors": "Tian C, Chen Y, Zhang J, Feng Y"
+  },
+  {
+    "year": 2024,
+    "number": 14,
+    "id": "2024_14",
+    "title": "Development of standard-based information requirements for the facility management of a canteen",
+    "authors": "Oliveira A, Granja J, Bolpagni M, Motamedi A, Azenha M"
+  },
+  {
+    "year": 2024,
+    "number": 15,
+    "id": "2024_15",
+    "title": "Assessing cost and benefit attributes of Building Information Modelling (BIM) implementation in Malaysian public agency: PLS-SEM approach",
+    "authors": "Mohamed H-A, Hashim N, Yusuwan N M, Hanafiah M H, Shamsuddin S M"
+  },
+  {
+    "year": 2024,
+    "number": 16,
+    "id": "2024_16",
+    "title": "Work order prioritization using neural networks to improve building operation",
+    "authors": "Ensafi M, Thabet W, Gao X"
+  },
+  {
+    "year": 2024,
+    "number": 17,
+    "id": "2024_17",
+    "title": "Ecosystem interoperability for the architecture, engineering, construction & operations (AECO) sector",
+    "authors": "Doe R, Kaur K, Selway M, Stumptner M"
+  },
+  {
+    "year": 2024,
+    "number": 18,
+    "id": "2024_18",
+    "title": "A cloud-based integration of Building Information Modeling and Virtual Reality through game engine to facilitate the design of Age-in-Place homes at the conceptual stage",
+    "authors": "Rostamiasl V, Jrade A"
+  },
+  {
+    "year": 2024,
+    "number": 19,
+    "id": "2024_19",
+    "title": "Digitalization and procurement in construction projects: An integrated BIM-based approach",
+    "authors": "Matos B C, Cruz C O, Branco F B"
+  },
+  {
+    "year": 2024,
+    "number": 20,
+    "id": "2024_20",
+    "title": "Instructor-practitioner collaborations via a web platform – design and practitioners&#x27; intention-to-use",
+    "authors": "Yusuf A, Akanmu A, Afolabi A, Ball S, Murzi H, Ofori-Boadu A"
+  },
+  {
+    "year": 2024,
+    "number": 21,
+    "id": "2024_21",
+    "title": "Influence of Information and Communication Technology Application in Construction Jobsites: A Systematic Review and Bibliometric Analysis",
+    "authors": "Toyin J O, Azhar S, Sattineni A, Fasoyinu A A"
+  },
+  {
+    "year": 2024,
+    "number": 22,
+    "id": "2024_22",
+    "title": "Artificial Intelligence in Cloud Computing technology in the Construction industry: a bibliometric and systematic review",
+    "authors": "Wang J, Antwi-Afari M F, Tezel A, Antwi-Afari P, Kasim T"
+  },
+  {
+    "year": 2024,
+    "number": 23,
+    "id": "2024_23",
+    "title": "Least Square Moment Balanced Machine: A New Approach To Estimating Cost To Completion For Construction Projects",
+    "authors": "Cheng M-Y, Khasani R R"
+  },
+  {
+    "year": 2024,
+    "number": 24,
+    "id": "2024_24",
+    "title": "Analysis of 5D BIM for cost estimation, cost control and payments",
+    "authors": "Pishdad P, Onungwa I O"
+  },
+  {
+    "year": 2024,
+    "number": 25,
+    "id": "2024_25",
+    "title": "Exploring the Enterprise BIM concept in practice: The case of Asset Management in a Norwegian hospital",
+    "authors": "Godager B, Mohn K, Merschbrock C, Huang L"
+  },
+  {
+    "year": 2024,
+    "number": 26,
+    "id": "2024_26",
+    "title": "Interoperable mixed reality for facility management: a cyber-physical perspective",
+    "authors": "Vaccarini M, Spegni F, Giretti A, Pirani M, Carbonari A"
+  },
+  {
+    "year": 2024,
+    "number": 27,
+    "id": "2024_27",
+    "title": "Unveiling BIM Core: Enhancing Long-Term Usability of Digital Building Documentation with an Advanced Representation Information Repository",
+    "authors": "Borghoff U M, Pfeiffer E, Rödig P"
+  },
+  {
+    "year": 2024,
+    "number": 28,
+    "id": "2024_28",
+    "title": "A framework of attributes for as-built BIM models: A systematic review",
+    "authors": "Radzi A R, Azmi N F, Kamaruzzaman S N, Rahman R A"
+  },
+  {
+    "year": 2024,
+    "number": 29,
+    "id": "2024_29",
+    "title": "Application of Blockchain in Procurement and Management of Building Services: A Critical and Systematic Review",
+    "authors": "Hewavitharana A, Perera S, Jin X, Seneviratne K, Bamdad K"
+  },
+  {
+    "year": 2024,
+    "number": 30,
+    "id": "2024_30",
+    "title": "Digitalization and tender evaluation in construction projects: a BIM-integrated MCDA approach supported by Macbeth",
+    "authors": "Matos B C, Cruz C O, Branco F B"
+  },
+  {
+    "year": 2024,
+    "number": 31,
+    "id": "2024_31",
+    "title": "A comprehensive analysis of the importance of investigating the impact of Construction 4.0 skills on project performance",
+    "authors": "Munianday P, Sarawak M, Rahman R A, Abdullah A-S, Esa M"
+  },
+  {
+    "year": 2024,
+    "number": 32,
+    "id": "2024_32",
+    "title": "Human-Data Interaction as a critical enabler of Electronic Performance Monitoring at construction sites",
+    "authors": "Calvetti D, Kifokeris D, Mêda P, Sousa H"
+  },
+  {
+    "year": 2024,
+    "number": 33,
+    "id": "2024_33",
+    "title": "Automation for HAZOP study: A state-of-the-art review and future research directions",
+    "authors": "Elhosary E, Moselhi O"
+  },
+  {
+    "year": 2024,
+    "number": 34,
+    "id": "2024_34",
+    "title": "Development of a Maturity Model for the Digital transformation of companies in the context of Construction Industry 4.0",
+    "authors": "Jäkel J-I, Fischerkeller F, Oberhoff T, Klemt-Albert K"
+  },
+  {
+    "year": 2024,
+    "number": 35,
+    "id": "2024_35",
+    "title": "State-of-the-art review on the integration of BIM with pavement management systems",
+    "authors": "Utami R, Osorio-Sandoval C, Thom N"
+  },
+  {
+    "year": 2024,
+    "number": 36,
+    "id": "2024_36",
+    "title": "Institutional shaping of CDE implementation in BIM-enabled AEC projects",
+    "authors": "Dolla T, Venkatachalam S, Kumar Delhi V S"
+  },
+  {
+    "year": 2024,
+    "number": 37,
+    "id": "2024_37",
+    "title": "Exploring the use of parametric design in the AEC sector to improve and ensure quality of drawings",
+    "authors": "Johanna Söderlund, Oliwer Weber, Patrick Ericson, Annika Moscati"
+  },
+  {
+    "year": 2024,
+    "number": 38,
+    "id": "2024_38",
+    "title": "A multi-label text classifier: application on an Italian public tender procedure, project ISCOL@",
+    "authors": "Locatelli M, Tagliabue L C, Di Giuda G M"
+  },
+  {
+    "year": 2024,
+    "number": 39,
+    "id": "2024_39",
+    "title": "BIM-based framework for optimization of CCTV surveillance in buildings",
+    "authors": "Aziz T, Zubair M U, Hassan M U, Ahmed M, Khan M A, Tanoli W A"
+  },
+  {
+    "year": 2024,
+    "number": 40,
+    "id": "2024_40",
+    "title": "MSFD-Net: A Multiscale Spatial Feature Descriptor Network for Semantic Segmentation of Large-Scale Bridge Point Clouds",
+    "authors": "Mafipour M S, Vilgertshofer S, Borrmann A"
+  },
+  {
+    "year": 2024,
+    "number": 41,
+    "id": "2024_41",
+    "title": "Investigating hosting project bank accounts (PBAs) on the blockchain and its potential value contribution to the UK construction industry",
+    "authors": "Scott D, Broyd T"
+  },
+  {
+    "year": 2024,
+    "number": 42,
+    "id": "2024_42",
+    "title": "SPECIAL ISSUE EDITORIAL: Managing the digital transformation of construction industry (CONVR 2023)",
+    "authors": "Getuli V, Rahimian F, Dawood N, Capone P, Bruttini A"
+  },
+  {
+    "year": 2024,
+    "number": 43,
+    "id": "2024_43",
+    "title": "Formalizing virtual construction safety training: a schematic data framework enabling real-world hazard simulations using BIM and location tracking",
+    "authors": "Speiser K, Teizer J"
+  },
+  {
+    "year": 2024,
+    "number": 44,
+    "id": "2024_44",
+    "title": "Driving simulator for road safety design: a comparison between virtual reality tests and on-field tests",
+    "authors": "Meocci M, Terrosi A, Paliotto A, La Torre F, Infante I"
+  },
+  {
+    "year": 2024,
+    "number": 45,
+    "id": "2024_45",
+    "title": "Leveraging large language models for enhanced construction safety regulation extraction",
+    "authors": "Tran S V-T, Yang J, Hussain R, Khan N, Kimito E C, Pedro A, Sotani M, Lee U-K, Park C"
+  },
+  {
+    "year": 2024,
+    "number": 46,
+    "id": "2024_46",
+    "title": "On-line repository of digital resources for a BIM-enabled learning environment",
+    "authors": "Bragadin M A, Morganti C, Ricci P C, Witt E D Q, Kahkonen K, Puolitaival T"
+  },
+  {
+    "year": 2024,
+    "number": 47,
+    "id": "2024_47",
+    "title": "Leveraging semantic web rule languages to define modeling assumptions for the structural analysis of unreinforced masonry buildings",
+    "authors": "Leonardi M L, Cursi S, Gigliarelli E, Oliveira D V, Azenha M"
+  },
+  {
+    "year": 2024,
+    "number": 48,
+    "id": "2024_48",
+    "title": "Human-in-the-Loop Digital Twin Framework for Ergonomics of Exoskeletons in Construction",
+    "authors": "Afolabi A, Yusuf A, Akanmu A"
+  },
+  {
+    "year": 2024,
+    "number": 49,
+    "id": "2024_49",
+    "title": "From BIM to digital twin. IOT data integration in asset management platform",
+    "authors": "Biagini C, Bongini A, Marzi L"
+  },
+  {
+    "year": 2024,
+    "number": 50,
+    "id": "2024_50",
+    "title": "BIM, GIS and BI Tools for a university asset management system supporting space management, occupancy evaluation and optimization strategies",
+    "authors": "Di Giuda G M, Meschini S, Gasbarri P, Accardo D, Tagliabue L C, Cacciaguerra E"
+  },
+  {
+    "year": 2024,
+    "number": 51,
+    "id": "2024_51",
+    "title": "Seamless Augmented Reality Registration Supporting Facility Management Operations in Unprepared Environments",
+    "authors": "Messi L, Spegni F, Vaccarini M, Corneli A, Binni L"
+  },
+  {
+    "year": 2024,
+    "number": 52,
+    "id": "2024_52",
+    "title": "Integrating spatial tracking and surveys for the evaluation of construction workers’ safety training with virtual reality",
+    "authors": "Getuli V, Bruttini A, Sorbi T, Fornasari V, Capone P"
+  },
+  {
+    "year": 2024,
+    "number": 53,
+    "id": "2024_53",
+    "title": "From NLP to Taxonomy: Identifying and Classifying Key Functionality Concepts of Multi-level Project Planning and Control Systems",
+    "authors": "Sheikhkhoshkar M, El Haouzi H B, Aubry A, Hamzeh F, Rahimian F"
+  },
+  {
+    "year": 2024,
+    "number": 54,
+    "id": "2024_54",
+    "title": "Agent-based simulation framework for enhanced construction site risk estimation and safety management",
+    "authors": "Sorbi T, Getuli V, Capone P, Rahimian F P"
+  },
+  {
+    "year": 2024,
+    "number": 55,
+    "id": "2024_55",
+    "title": "Automatic crack classification on asphalt pavement surfaces using convolutional neural networks and transfer learning",
+    "authors": "Matarneh S, Elghaish F, Edwards D J, Rahimian F P, Abdellatef E, Ejohwomu O"
+  },
+  {
+    "year": 2024,
+    "number": 56,
+    "id": "2024_56",
+    "title": "Intertwining digital design and neuroscience: a systematic review of quantitative parameters and tools for assessing user well-being in immersive experience",
+    "authors": "Getuli V, D&#x27;Ascenzi E, Fiesoli I"
+  },
+  {
+    "year": 2024,
+    "number": 57,
+    "id": "2024_57",
+    "title": "Enhancing building sustainability: A comprehensive review and methodological roadmap for retrofit strategies",
+    "authors": "Imani E, Dawood H, Dawood N, Occhipinti A"
+  },
+  {
+    "year": 2024,
+    "number": 58,
+    "id": "2024_58",
+    "title": "Enhancing accuracy in cost estimation: structured cost data integration and model validation",
+    "authors": "Cassandro J, Mirarchi C, Zanchetta C, Pavan A"
+  },
+  {
+    "year": 2025,
+    "number": 1,
+    "id": "2025_01",
+    "title": "Predicting mental workload of using exoskeletons for construction work: a deep learning approach",
+    "authors": "Afolabi A, Yusuf A, Akanmu A"
+  },
+  {
+    "year": 2025,
+    "number": 2,
+    "id": "2025_02",
+    "title": "The role of machine learning in automated code checking – a systematic literature review",
+    "authors": "Alnuzha M, Bloch T"
+  },
+  {
+    "year": 2025,
+    "number": 3,
+    "id": "2025_03",
+    "title": "Transformative trajectories: PLS-SEM analysis of factors influencing emerging technologies in construction adoption in Malaysia",
+    "authors": "Khudzari F, Haron A T, Ayer S K, Rahman R A"
+  },
+  {
+    "year": 2025,
+    "number": 4,
+    "id": "2025_04",
+    "title": "Enhancing computational thinking in construction education: The role of sensor data analytics with block-based programming",
+    "authors": "Khalid M, Akanmu A, Murzi H, Awolusi I"
+  },
+  {
+    "year": 2025,
+    "number": 5,
+    "id": "2025_05",
+    "title": "Additive manufacturing in construction: state of the art and emerging trends in civil engineering",
+    "authors": "Gardan J, Hedjazi L, Attajer A"
+  },
+  {
+    "year": 2025,
+    "number": 6,
+    "id": "2025_06",
+    "title": "Small construction materials detection: an approach of enhanced feature extraction and representation",
+    "authors": "Yujie L, Nong Y"
+  },
+  {
+    "year": 2025,
+    "number": 7,
+    "id": "2025_07",
+    "title": "Automated Energy Performance Monitoring and Occupant Engagement in Buildings through Blockchain-Enabled Non-Fungible Tokens",
+    "authors": "Naderi H, Shojaei A, Heydari MH"
+  },
+  {
+    "year": 2025,
+    "number": 8,
+    "id": "2025_08",
+    "title": "Comparative analysis of quantity take-off in concrete, steel bars and formwork in apartment buildings based on CAD and BIM methodologies",
+    "authors": "Saavedra R, Meléndez W, Garcés G"
+  },
+  {
+    "year": 2025,
+    "number": 9,
+    "id": "2025_09",
+    "title": "Probabilistic risk identification and assessment model for construction projects using elicitation based bayesian network",
+    "authors": "Khodabakhshian A, Re Cecconi F, Lopez Droguett E"
+  },
+  {
+    "year": 2025,
+    "number": 10,
+    "id": "2025_10",
+    "title": "Design and Usability Evaluation of an End User Programming Environment for Equipping Construction Students with Sensor Data Analytics Skills",
+    "authors": "Khalid M, Akanmu A, Afolabi A, Murzi H, Awolusi I, Agee P"
+  },
+  {
+    "year": 2025,
+    "number": 11,
+    "id": "2025_11",
+    "title": "A systematic review of criteria influencing the integration of BIM and Immersive Technology in building projects",
+    "authors": "Pham Van B, Wong P, Abbasnejad B"
+  },
+  {
+    "year": 2025,
+    "number": 12,
+    "id": "2025_12",
+    "title": "BIM-FM integration through openBIM: Solutions for interoperability towards efficient operations",
+    "authors": "Otranto R B, Miceli Junior G, Pellanda P C"
+  },
+  {
+    "year": 2025,
+    "number": 13,
+    "id": "2025_13",
+    "title": "Implementation of a BIM Workflow for Building Permit Coordination in Urban Metro Projects",
+    "authors": "Urlainis A, Mitelman A"
+  },
+  {
+    "year": 2025,
+    "number": 14,
+    "id": "2025_14",
+    "title": "An ontology for digital twin operations and maintenance use cases in the AECO industry",
+    "authors": "Ghorbani Z, Messner J"
+  },
+  {
+    "year": 2025,
+    "number": 15,
+    "id": "2025_15",
+    "title": "Integration of 4D BIM and Robot Task Planning: Creation and Flow of Construction-Related Information for Action-Level Simulation of Indoor Wall Frame Installation",
+    "authors": "Oyediran H, Turner W, Kim K, Barrows M"
+  },
+  {
+    "year": 2025,
+    "number": 16,
+    "id": "2025_16",
+    "title": "Risk-based completion cost prediction approach in construction projects utilizing machine learning",
+    "authors": "Turkyilmaz A H, Polat G"
+  },
+  {
+    "year": 2025,
+    "number": 17,
+    "id": "2025_17",
+    "title": "Leveraging user-generated content to enhance heritage monitoring protocols and resources allocation through aspect-based sentiment analysis",
+    "authors": "D’Orazio M, di Giuseppe E, Mariotti C, Muccioli M F"
+  },
+  {
+    "year": 2025,
+    "number": 18,
+    "id": "2025_18",
+    "title": "Classification of construction professionals’ attitudes toward using robots in applications of Human Robot Collaboration",
+    "authors": "Sam M, Franz B"
+  },
+  {
+    "year": 2025,
+    "number": 19,
+    "id": "2025_19",
+    "title": "A review of machine learning for analysing accident reports in the construction industry",
+    "authors": "Shayboun M, Kifokeris D, Koch C"
+  },
+  {
+    "year": 2025,
+    "number": 20,
+    "id": "2025_20",
+    "title": "Exploring current research gaps and opportunities in facility management for construction",
+    "authors": "Durmus D, Carbonari A, Giretti A, Turk Ž"
+  },
+  {
+    "year": 2025,
+    "number": 21,
+    "id": "2025_21",
+    "title": "Integration of IPD and IoT on Construction Industry Supply Chain performance with a sustainable development approach",
+    "authors": "Lotfi M, Karakouzian M"
+  },
+  {
+    "year": 2025,
+    "number": 22,
+    "id": "2025_22",
+    "title": "Building digital trust in CDE-based BIM workflows: Key strategies",
+    "authors": "Brelih A, Klinc R"
+  },
+  {
+    "year": 2025,
+    "number": 23,
+    "id": "2025_23",
+    "title": "Integration of Pavement Finite Element simulation with Digital Twin: Current Practices, Emerging Trends, and Future Enablers",
+    "authors": "Oditallah M, Alam M, Ekambaram P, Ranjha S"
+  },
+  {
+    "year": 2025,
+    "number": 24,
+    "id": "2025_24",
+    "title": "An Enhanced HBIM Framework Integrating Advanced Technologies to strengthen the Cultural Heritage",
+    "authors": "Bounouioua F, Rouag Saffidine D, Korichi A"
+  },
+  {
+    "year": 2025,
+    "number": 25,
+    "id": "2025_25",
+    "title": "System- and Data-integrated linking of digital 3D models of existing bridge structures with Knowledge Graphs of non-destructive diagnostic methods",
+    "authors": "Jäkel J-I, Heinlein E, Morgenstern E, Kim H, Klemt-Albert K"
+  },
+  {
+    "year": 2025,
+    "number": 26,
+    "id": "2025_26",
+    "title": "Understanding Design Rationale and Intent through Natural Language Processing analysis: A search for Consensus",
+    "authors": "Wyke S, Munch Lindhard S"
+  },
+  {
+    "year": 2025,
+    "number": 27,
+    "id": "2025_27",
+    "title": "Automatic detection of the health status of workplaces by processing building end-users’ maintenance requests",
+    "authors": "D’Orazio M, Bernardini G, Di Giuseppe E"
+  },
+  {
+    "year": 2025,
+    "number": 28,
+    "id": "2025_28",
+    "title": "An Open and Standards-Compliant Platform for Product Data Templates in Digital Construction",
+    "authors": "El Sibaii M, Granja J, Azenha M"
+  },
+  {
+    "year": 2025,
+    "number": 29,
+    "id": "2025_29",
+    "title": "Artificial intelligence applications for proactive dispute management in the construction industry: A systematic literature review",
+    "authors": "Francis M, Perera S, Zhou W, Nanayakkara S"
+  },
+  {
+    "year": 2025,
+    "number": 30,
+    "id": "2025_30",
+    "title": "A holistic approach to information requirements: Integration of level of information need and information delivery specification",
+    "authors": "Akbas E, Bolpagni M, Borrmann A, Boeykens S, Mellenthin Filardo M, Liu L, Beetz J"
+  },
+  {
+    "year": 2025,
+    "number": 31,
+    "id": "2025_31",
+    "title": "RealCONs: A Digital Framework for Construction Reporting Accuracy and Early Delay Detection",
+    "authors": "Radman K, Babaeian Jelodar M, Lovreglio R"
+  },
+  {
+    "year": 2025,
+    "number": 32,
+    "id": "2025_32",
+    "title": "From informative to co-design: the role of immersive Virtual Reality for user-involvement in healthcare facility design",
+    "authors": "Sateei S, Roupé M, Johansson M"
+  },
+  {
+    "year": 2025,
+    "number": 33,
+    "id": "2025_33",
+    "title": "Applying Machine Learning for Predictive Analysis in Project-Based Data: Insights into Variation Orders",
+    "authors": "Nishat M M, Ahsan A, Olsson N O E"
+  },
+  {
+    "year": 2025,
+    "number": 34,
+    "id": "2025_34",
+    "title": "Decentralized Data Networks for Lifecycle Management in the Built Environment",
+    "authors": "Bucher D F, Hunhevicz J J, Byers B S, Honic M, De Wolf C, Hall D M"
+  },
+  {
+    "year": 2025,
+    "number": 35,
+    "id": "2025_35",
+    "title": "Autonomous Mixed Reality Framework for Real-Time Construction Inspection",
+    "authors": "Tao B, Li J & Bosché F"
+  },
+  {
+    "year": 2025,
+    "number": 36,
+    "id": "2025_36",
+    "title": "Wearable Sensor-Based Fatigue Classification Under Diverse Thermal Conditions. Journal of Information Technology in Construction",
+    "authors": "Khan M, Anjum S, Ibrahim A, Nnaji C, Aryal A, Koh A S"
+  },
+  {
+    "year": 2025,
+    "number": 37,
+    "id": "2025_37",
+    "title": "Automated scheduling method for reducing spatial-temporal conflict safety risks, using ML and BIM",
+    "authors": "Emamialeagha H, Nazari A, Shafaat A, Shalchian S"
+  },
+  {
+    "year": 2025,
+    "number": 38,
+    "id": "2025_38",
+    "title": "Foundations for Construction 5.0: A Review-based Taxonomy for Construction Worker Action Understanding",
+    "authors": "Nanduri S K, Delhi V S K"
+  },
+  {
+    "year": 2025,
+    "number": 39,
+    "id": "2025_39",
+    "title": "Proposing a Digital Twin DataDOSE Framework for Asset Management in State Departments of Transportation",
+    "authors": "Nassereddine H, Khoshkenar A, Maier F, Pratt W S, Ramadan B, Bou Hatoum M, Mitchell A"
+  },
+  {
+    "year": 2025,
+    "number": 40,
+    "id": "2025_40",
+    "title": "Automated Bottom-Up, Top-Down Method for Creating Digital Staircase Models from Dense Point Clouds Using Parametric Prototype Models and Model Fitting",
+    "authors": "Mehranfar M, Braun A, Borrman A, Turkan Y"
+  },
+  {
+    "year": 2025,
+    "number": 41,
+    "id": "2025_41",
+    "title": "An Innovative Software Development Methodology for Deep Learning-Driven Visual Computing in Built Environment Applications",
+    "authors": "Perera P, Perera S, Jin X, Rashidi M, Nanayakkara S, Yazbek G, Yazbek A"
+  },
+  {
+    "year": 2025,
+    "number": 42,
+    "id": "2025_42",
+    "title": "Dynamic building model for interactive hazard and crowd evacuation simulations",
+    "authors": "Al-Sadoon N, Scherer R, Menzel K"
+  },
+  {
+    "year": 2025,
+    "number": 43,
+    "id": "2025_43",
+    "title": "BIM integration in higher education: A global assessment",
+    "authors": "Dotta Correa S, Turk Ž, Dujc J"
+  },
+  {
+    "year": 2025,
+    "number": 44,
+    "id": "2025_44",
+    "title": "Process time estimation for workstations in modular construction production line",
+    "authors": "Bhatia A P S, Moselhi O, Han SH"
+  },
+  {
+    "year": 2025,
+    "number": 45,
+    "id": "2025_45",
+    "title": "Automated Steel Structure Model Reconstruction through Point Cloud Instance Segmentation and Parametric Shape Fitting",
+    "authors": "Noichl F, Pan Y, Borrmann A"
+  },
+  {
+    "year": 2025,
+    "number": 46,
+    "id": "2025_46",
+    "title": "Decentralized and Collaborative Information Management System in Construction Contract Administration: A change management case study",
+    "authors": "Torkanfar N, Rezazadeh Azar E, McCabe B"
+  },
+  {
+    "year": 2025,
+    "number": 47,
+    "id": "2025_47",
+    "title": "Enhancing safety training and hazard identification in construction projects using 360-degree panoramic images",
+    "authors": "Taha T, Abdelaty A, Marzouk M"
+  },
+  {
+    "year": 2025,
+    "number": 48,
+    "id": "2025_48",
+    "title": "Knowledge transfer from blockchain engineers to construction: exploring the technical concerns of using blockchain for payments in the construction industry",
+    "authors": "Scott D J, Broyd T"
+  },
+  {
+    "year": 2025,
+    "number": 49,
+    "id": "2025_49",
+    "title": "A Review of the Application of Ontologies and Semantic Web for Building Information Modelling and Digital Twins Based Construction Management",
+    "authors": "Palihakkara A D, Osorio-Sandoval C A, Tizani W"
+  },
+  {
+    "year": 2025,
+    "number": 50,
+    "id": "2025_50",
+    "title": "Advances in Human-Robot Collaboration (HRC) in Construction 5.0 for building construction: A bibliometric and systematic literature review",
+    "authors": "Garcés G"
+  },
+  {
+    "year": 2025,
+    "number": 51,
+    "id": "2025_51",
+    "title": "Application of virtual reality to assess thermal, visual perception, and users&#x27; adaptive behaviors for sedentary activities",
+    "authors": "Arowoiya V, Moehler R C, Fang Y"
+  },
+  {
+    "year": 2025,
+    "number": 52,
+    "id": "2025_52",
+    "title": "Impacts of Wearable Robots in Mitigating Musculoskeletal Disorders amongst Masons: Cognitive States, Productivity, and Discomfort",
+    "authors": "Ofori J, Tomori M, Ogunseiju O"
+  },
+  {
+    "year": 2025,
+    "number": 53,
+    "id": "2025_53",
+    "title": "From Data to Cultural Response: A Machine Learning–Driven Digital Twin Model for Smart Heritage Precincts in Urban Context",
+    "authors": "Geng S, Yan S, Chau H-W, Jamei E, Vrcelj Z"
+  },
+  {
+    "year": 2025,
+    "number": 54,
+    "id": "2025_54",
+    "title": "Work Breakdown Structure and Construction Process Framework for a Hybrid 3D-Printed Modular Building",
+    "authors": "Sari M, Berawi M A, Taswin W F, Saroji G, Miraj P"
+  },
+  {
+    "year": 2025,
+    "number": 55,
+    "id": "2025_55",
+    "title": "Synergistic Integration of BIM and Prefabrication for Enhanced Architectural Excellence",
+    "authors": "Bidhendi A, Nahri Z, Motamed Manesh M, Poshdar M, Ghaffarian Hoseini A"
+  },
+  {
+    "year": 2025,
+    "number": 56,
+    "id": "2025_56",
+    "title": "A Deployable Solution for Indoor Tracking of Workers in Construction Sites through Bluetooth Low Energy Technology",
+    "authors": "Khazen M, Nik-Bakht M, Moselhi O, Dungen J"
+  },
+  {
+    "year": 2025,
+    "number": 57,
+    "id": "2025_57",
+    "title": "Deep Learning Enabled Computer Vision Model for Automated Safety Compliance in Construction Environments",
+    "authors": "Mohy A A, Bassioni H A, Elgendi E O, Hassan T M"
+  },
+  {
+    "year": 2025,
+    "number": 58,
+    "id": "2025_58",
+    "title": "From Competency Mapping to Digital Twin Integration: Developing a Next-Gen Digital Project Manager Model for Smart Construction",
+    "authors": "Owais O A, Poshdar M, GhaffarianHoseini A, Ying F, Jaafar K, Sarhan S, Sheikhkhoshkar M"
+  },
+  {
+    "year": 2025,
+    "number": 59,
+    "id": "2025_59",
+    "title": "Investigating the Relationship Between Situational Awareness and Cognitive Load in a Mixed Reality Learning Environment for Construction Education",
+    "authors": "Tomori M, Ogunseiju O"
+  },
+  {
+    "year": 2025,
+    "number": 60,
+    "id": "2025_60",
+    "title": "Enhancing Indoor Environmental Quality through IoT: A Review of Applications and Challenges",
+    "authors": "Ghiai M, Pahlevani M"
+  },
+  {
+    "year": 2025,
+    "number": 61,
+    "id": "2025_61",
+    "title": "Blockchain-based approach to improve environmental, social, and governance (ESG) reporting in construction organizations",
+    "authors": "Singh A K, Dugyala N R, Rahimian F, Elghaish F, Mohandes S R"
+  },
+  {
+    "year": 2025,
+    "number": 62,
+    "id": "2025_62",
+    "title": "A framework to analyse the energy and economic performance of shaded building integrated photovoltaic (BIPV) facades in low-rise and high-rise buildings in tropical climate",
+    "authors": "Azeem A, Thomas A"
+  },
+  {
+    "year": 2025,
+    "number": 63,
+    "id": "2025_63",
+    "title": "Exploring the determinants of Construction 4.0 implementation in Australian Construction Industry: A SWOT Analysis",
+    "authors": "Siriwardhana S, Moehler R, Fang Y"
+  },
+  {
+    "year": 2025,
+    "number": 64,
+    "id": "2025_64",
+    "title": "Optimised denoising-based deep learning classification for evaluating concrete surface cracks",
+    "authors": "Matarneh S, Elghaish F, Pour Rahimian F, Abdellatef E, Tezel A, Mahamadu A-M, Abdelmegid M"
+  },
+  {
+    "year": 2025,
+    "number": 65,
+    "id": "2025_65",
+    "title": "Impact of 360 VR storytelling on high school students’ understanding and decision-making towards a construction program",
+    "authors": "Shen J, Wen J"
+  },
+  {
+    "year": 2025,
+    "number": 66,
+    "id": "2025_66",
+    "title": "Establishing a machine-learning-supported tool for the identification of necessary building-strengthening measures in the design phase of urban tunnel projects",
+    "authors": "Dengg F, Voit K, Zeman O"
+  },
+  {
+    "year": 2025,
+    "number": 67,
+    "id": "2025_67",
+    "title": "Infrastructure management via BIM model: integration of structural health monitoring and ANN-based damage assessment",
+    "authors": "Porto Oliveira J G, Dominguez Sotelino E"
+  },
+  {
+    "year": 2025,
+    "number": 68,
+    "id": "2025_68",
+    "title": "Holistic framework for soft costs in BIM-based construction projects",
+    "authors": "Farouk A M, Haron A T, Papadonikolaki E, Rahman R A"
+  },
+  {
+    "year": 2025,
+    "number": 69,
+    "id": "2025_69",
+    "title": "A life cycle cost analysis framework to compare fixed sensor network and on-demand robot-based data collection in indoor building environments",
+    "authors": "Mantha B R K, Kalasapudi V S, Upadhyaya A V A, Thomas A"
+  },
+  {
+    "year": 2025,
+    "number": 70,
+    "id": "2025_70",
+    "title": "Navigating geometric complexity in digital heritage: a review of AI-based semantic segmentation",
+    "authors": "Battina S"
+  },
+  {
+    "year": 2025,
+    "number": 71,
+    "id": "2025_71",
+    "title": "Investigating the persistence of unstructured data in AEC: A critical realist exploration of domain challenges in the Irish construction industry",
+    "authors": "Tariq H, McNally C, O’Donnell J"
+  },
+  {
+    "year": 2025,
+    "number": 72,
+    "id": "2025_72",
+    "title": "Dynamic material management for improved multi-crane operations",
+    "authors": "Moussavi P, Park P, Khodabandelu A"
+  },
+  {
+    "year": 2025,
+    "number": 73,
+    "id": "2025_73",
+    "title": "An ontology-driven bi-directional workflow for integrating project management data into the IFC standard",
+    "authors": "Kone V, Mahesh G"
+  },
+  {
+    "year": 2025,
+    "number": 74,
+    "id": "2025_74",
+    "title": "Virtual reality integration in construction pre-task planning: A qualitative case study of implementation challenges and opportunities",
+    "authors": "Gurav N, Din Z U"
+  },
+  {
+    "year": 2025,
+    "number": 75,
+    "id": "2025_75",
+    "title": "A systematic and bibliometric review on physiological monitoring systems and wearable sensing devices for mental status monitoring in construction: Trends, limitations, and future directions",
+    "authors": "Xu D, Albeaino G"
+  },
+  {
+    "year": 2025,
+    "number": 76,
+    "id": "2025_76",
+    "title": "Implementing strategic AI policies for ethical and sustainable smart cities",
+    "authors": "Okonta E D, Rahimian F, Agu N L, Michael E O"
+  },
+  {
+    "year": 2025,
+    "number": 77,
+    "id": "2025_77",
+    "title": "Enhancing engineering education on circular economy in water systems leveraging mixed reality",
+    "authors": "Lee Y-C, Leite F"
+  },
+  {
+    "year": 2025,
+    "number": 78,
+    "id": "2025_78",
+    "title": "Beyond surveys: objective EEG-based acceptance of AR-HMDS for construction training",
+    "authors": "Yang X, Ju H, Withers J, Bulbul T"
+  },
+  {
+    "year": 2026,
+    "number": 1,
+    "id": "2026_01",
+    "title": "A planning schema of on-site construction robot operation",
+    "authors": "Li, F., Beauchat, T., Hu, Y., & Leich, R"
+  },
+  {
+    "year": 2026,
+    "number": 2,
+    "id": "2026_02",
+    "title": "Ethical and social risks of exoskeleton in the construction industry: a systematic literature review",
+    "authors": "Tomori, M., Rudraraju, L., Ogunseiju, O., Hatami, N., & Cho, Y."
+  },
+  {
+    "year": 2026,
+    "number": 3,
+    "id": "2026_03",
+    "title": "An enabling tool for BIM-based embodied carbon assessment in high-rise construction",
+    "authors": "Costa, M. D. D., & Rotimi, J. O. B."
+  },
+  {
+    "year": 2026,
+    "number": 4,
+    "id": "2026_04",
+    "title": "Automated geometry-based analysis for object-level Scan-vs-BIM validation of TBE components",
+    "authors": "Kinnen, T., & Blankenbach, J."
+  },
+  {
+    "year": 2026,
+    "number": 5,
+    "id": "2026_05",
+    "title": "Scalable cloud-based transfer learning for building energy prediction from limited digital twin data",
+    "authors": "Mahamedi, E., Suliman, A., & Wonders, M."
+  },
+  {
+    "year": 2026,
+    "number": 6,
+    "id": "2026_06",
+    "title": "A CDE ecosystem for the architecture, engineering & construction (AECO) sector",
+    "authors": "Doe, R., Kaur, K., Selway, M., & Stumptner, M."
+  },
+  {
+    "year": 2026,
+    "number": 7,
+    "id": "2026_07",
+    "title": "Digital twins in the construction industry: A systematic review of current practices and future directions",
+    "authors": "Wang, Y., Rezaei, A., & Hicks, S."
+  },
+  {
+    "year": 2026,
+    "number": 8,
+    "id": "2026_08",
+    "title": "How to scale a 3D concrete printing facility? A stochastic decision-support framework for production investment",
+    "authors": "Walzer, A. N., Kozlova, M., Mohite, A., Yeomans, J. S., & Hall D. M."
+  },
+  {
+    "year": 2026,
+    "number": 9,
+    "id": "2026_09",
+    "title": "Enhancing regulatory compliance in AEC industry via LLM-powered decision frameworks",
+    "authors": "Al Nama, E., Mahmud, M., & Al Madhoob, H."
+  },
+  {
+    "year": 2026,
+    "number": 10,
+    "id": "2026_10",
+    "title": "Information requirements for BIM: Current practice and implementation in Germany",
+    "authors": "Mellenthin Filardo, M., Ruppert, F., & Melzner J."
+  },
+  {
+    "year": 2026,
+    "number": 11,
+    "id": "2026_11",
+    "title": "A path with no obstacles leads to nowhere: An FCM based modelling of consequences of obstacles on BIM application in architectural design",
+    "authors": "Hosseini Nourzad, S. H., Saghatforoush, E., Zareravasan, A., Jadidoleslami, S., & Mansouri, T."
+  },
+  {
+    "year": 2026,
+    "number": 12,
+    "id": "2026_12",
+    "title": "Digital twins in civil engineering",
+    "authors": "Peralta, P., Ahmad, M. E., Al-Zuriqat, T., Chillón Geck, C., Al-Nasser, H., Dragos, K., Chmelnizkij, A., & Smarsly, K."
+  },
+  {
+    "year": 2026,
+    "number": 13,
+    "id": "2026_13",
+    "title": "Multiuser immersive VR versus BIM platforms for remote AEC team collaboration",
+    "authors": "Astaneh Asl, B., Tuscano, T. Z., & Muralidhar Sathyanarayana, A."
+  },
+  {
+    "year": 2026,
+    "number": 14,
+    "id": "2026_14",
+    "title": "Pathways to cyber peril: Ten configurational routes to cybersecurity breaches in the FM industry",
+    "authors": "Parn, E. A., Sonkor, M. S., García de Soto, B., & Kookalani, S."
+  },
+  {
+    "year": 2026,
+    "number": 15,
+    "id": "2026_15",
+    "title": "Anthropomorphic robots in construction: A comprehensive review and analysis for deployment",
+    "authors": "Dulanto, P., Mutis, I., & Hussain, S. M."
+  },
+  {
+    "year": 2026,
+    "number": 16,
+    "id": "2026_16",
+    "title": "A critical analysis of the direction of BIM development: From CAD through file-based approaches and SaaS to granular data",
+    "authors": "Borkowski, A. S."
+  },
+  {
+    "year": 2026,
+    "number": 17,
+    "id": "2026_17",
+    "title": "SPECIAL ISSUE EDITORIAL: Construction 5.0",
+    "authors": "Zou, Y., Guo, B. H. W., Feng, Z., & Jelodar, M. B."
+  },
+  {
+    "year": 2026,
+    "number": 18,
+    "id": "2026_18",
+    "title": "Extending building lifespan: Integrating BIM and MCDM for strategic rehabilitation",
+    "authors": "Fernández-Mora, V., Navarro, I. J., & Yepes, V."
+  },
+  {
+    "year": 2026,
+    "number": 19,
+    "id": "2026_19",
+    "title": "Automated generation of IFC-compliant bridge information models from structured design data",
+    "authors": "Chen, Y., Lin, C., Sui, H., Okauchi, R., Akita, A., & Chun, P-J."
+  },
+  {
+    "year": 2026,
+    "number": 20,
+    "id": "2026_20",
+    "title": "A human-centered approach to reframing job satisfaction in the BIM-enabled construction industry",
+    "authors": "Mirzaei, S., Bogus, S. M., & Bunt, S."
+  },
+  {
+    "year": 2026,
+    "number": 21,
+    "id": "2026_21",
+    "title": "BIM and ISO 19650 implementation in the Welsh construction industry: A case study of bottom-up governance in a non-mandated region",
+    "authors": "Rawdin, A., Khudhair, A., & Li, H."
+  },
+  {
+    "year": 2026,
+    "number": 22,
+    "id": "2026_22",
+    "title": "Limited-data transfer learning for semantic segmentation and pre-labeling of 3D shell construction LiDAR scans",
+    "authors": "Rauch, L., & Braml, T."
+  },
+  {
+    "year": 2026,
+    "number": 23,
+    "id": "2026_23",
+    "title": "Enhancing safety-critical procedural training for battery energy storage systems using immersive virtual reality",
+    "authors": "Wang, X., & Messner, J. I."
+  },
+  {
+    "year": 2026,
+    "number": 24,
+    "id": "2026_24",
+    "title": "Supervised reinforcement learning to automate mechanical and plumbing trade clash resolution: A preliminary case study",
+    "authors": "Harode, A., Thabet, W., & Gao, X."
+  },
+  {
+    "year": 2026,
+    "number": 25,
+    "id": "2026_25",
+    "title": "Machine learning-based decision support framework for BIM component specification",
+    "authors": "Geç, İ., & Güzelci, O. Z."
+  },
+  {
+    "year": 2026,
+    "number": 26,
+    "id": "2026_26",
+    "title": "Automated hazard identification and energy-based risk assessment for tower crane lifting operations using RTK-GNSS positioning and tracking",
+    "authors": "Hong, K., & Teizer, J."
+  },
+  {
+    "year": 2026,
+    "number": 27,
+    "id": "2026_27",
+    "title": "Instantaneous project controls as a source of innovation in design and construction: Exploring cumulative and transformative changes in complex systems development",
+    "authors": "Abbaszadegan, A., Grau, D., & Back, W. E."
+  },
+  {
+    "year": 2026,
+    "number": 28,
+    "id": "2026_28",
+    "title": "Training data generation for construction instance segmentation from target domains",
+    "authors": "Yan, X., & Wang, Z."
+  },
+  {
+    "year": 2026,
+    "number": 29,
+    "id": "2026_29",
+    "title": "A novel framework for structuring and automating schedule-ready data from BIM for advanced construction scheduling",
+    "authors": "Amarkhil, Q., & Elwakil, E."
+  },
+  {
+    "year": 2026,
+    "number": 30,
+    "id": "2026_30",
+    "title": "Automating construction site guardrail safety inspection using BIM and point cloud segmentation",
+    "authors": "Bharathi, V. & Teizer, J."
+  },
+  {
+    "year": 2026,
+    "number": 31,
+    "id": "2026_31",
+    "title": "Application of artificial intelligence in construction health and safety management: A systematic review and path forward",
+    "authors": "Gbiengu, P., Khan, M., Ibrahim, A., Anjum, S., Sakib, M. N., & Nnaji, C."
+  },
+  {
+    "year": 2026,
+    "number": 32,
+    "id": "2026_32",
+    "title": "A MOKA mitigation approach for computational design challenges",
+    "authors": "Sandberg, M., & Mikaelsson, R."
+  },
+  {
+    "year": 2026,
+    "number": 33,
+    "id": "2026_33",
+    "title": "Ecosystem-based servitization assessment for the use case of building permit processes",
+    "authors": "Fauth, J., Strnadl, C. F., Brenner, M., Wildenauer, A. & Heitzhausen, H."
+  },
+  {
+    "year": 2026,
+    "number": 34,
+    "id": "2026_34",
+    "title": "Level of History (LoH) in HBIM-T: A methodology for modeling and visualizing historical uncertainty in digital models of architectural heritage",
+    "authors": "Kwast Kotlarek, U., & Szóstak, M."
+  },
+  {
+    "year": 2026,
+    "number": 35,
+    "id": "2026_35",
+    "title": "Digital twins using NVIDIA Omniverse and OpenUSD: A proof-of-concept implementation",
+    "authors": "Elias, C., & Issa, R., R., A."
+  },
+  {
+    "year": 2026,
+    "number": 36,
+    "id": "2026_36",
+    "title": "A knowledge graph-based digital twin system for bridge network condition monitoring",
+    "authors": "Ramonell Cazador, C., Pauwels, P., & Chacón, R."
+  },
+  {
+    "year": 2026,
+    "number": 37,
+    "id": "2026_37",
+    "title": "BIM-based immersive virtual reality framework for understanding hydraulic transients in pressurized pipelines",
+    "authors": "Loddo, F., Aschieri, D. L. D., & Di Battista, A."
+  },
+  {
+    "year": 2026,
+    "number": 38,
+    "id": "2026_38",
+    "title": "Integrating large language models and knowledge graphs for adaptive design review",
+    "authors": "Alnuzha, M., & Bloch, T."
+  },
+  {
+    "year": 2026,
+    "number": 39,
+    "id": "2026_39",
+    "title": "Developing digital twins for bridge infrastructure: Roadmap and challenges from a proof-of-concept R&D study",
+    "authors": "Borjigin, O., Sturts Dossick, C., Treece, B., Thonstad, T., Bernard, T., & Motley, M."
+  },
+  {
+    "year": 2026,
+    "number": 40,
+    "id": "2026_40",
+    "title": "A data-driven and theory-guided framework for developing and validating human-robot collaboration training modules for the construction workforce",
+    "authors": "Olukanni, E., Akanmu, A., & Jebelli, H."
+  },
+  {
+    "year": 2026,
+    "number": 41,
+    "id": "2026_41",
+    "title": "Towards a semantic digital twin for construction site PM emission management: Threshold modelling and validation for alerting workflows",
+    "authors": "Bruttini, A., Hagedorn, P., Getuli, V., Sorbi, T., & Capone, P."
+  },
+  {
+    "year": 2026,
+    "number": 42,
+    "id": "2026_42",
+    "title": "Towards trustworthy LLMs for project management: Benchmarking a vector hybrid and graph RAG architectures",
+    "authors": "Navarro-Bringas, E."
+  },
+  {
+    "year": 2026,
+    "number": 43,
+    "id": "2026_43",
+    "title": "Operational digital twins in the built environment: A systematic review of semantic infrastructure and deployment practice",
+    "authors": "Elias, C., Hutchins, I., & Issa, R. R. A."
+  },
+  {
+    "year": 2026,
+    "number": 44,
+    "id": "2026_44",
+    "title": "BIM-based ontological framework for individualised site access verification",
+    "authors": "Wakefield, J., Doukari, O., Martinez, P., & Kassem, M."
+  },
+  {
+    "year": 2026,
+    "number": 45,
+    "id": "2026_45",
+    "title": "Toward trustworthy construction safety hazard detection with visual-language models",
+    "authors": "Orooje, M. S., Re Cecconi, F., Lee, G., Mei, Q., & Adil, M."
+  },
+  {
+    "year": 2026,
+    "number": 46,
+    "id": "2026_46",
+    "title": "Performance-driven clause prioritization and smart contract synthesis for construction contract governance: A proof-of-concept framework and preliminary evaluation",
+    "authors": "Moayyed, E., & Anumba, C. J."
+  },
+  {
+    "year": 2026,
+    "number": 47,
+    "id": "2026_47",
+    "title": "Leadership and the integration challenge: A grounded theory study of digital transformation in AECO",
+    "authors": "Olofsson Hallén, K., Forsman, M., & Eriksson, A."
+  },
+  {
+    "year": 2026,
+    "number": 48,
+    "id": "2026_48",
+    "title": "Comparison of surveying techniques for the built environment: A literature review and practical evaluation",
+    "authors": "Nascimento, J., Santos, J., & Escórcio, P."
+  },
+  {
+    "year": 2026,
+    "number": 49,
+    "id": "2026_49",
+    "title": "BIM and additive manufacturing in 3D concrete printing: A systematic review of digital integration frameworks",
+    "authors": "Fakhr Ghasemi, A., Hu, Y., & Pinto Duarte, J."
+  },
+  {
+    "year": 2026,
+    "number": 50,
+    "id": "2026_50",
+    "title": "From visual detection to traceable progress evidence: A schedule-driven ontology framework for construction monitoring",
+    "authors": "Madaschi, F., Cassandro, J., & Trani, M. L."
+  },
+  {
+    "year": 2026,
+    "number": 51,
+    "id": "2026_51",
+    "title": "Digital twin in design architecture: Impact of DT in architectural design for improved building lifecycle management",
+    "authors": "Hasanain, F. A., & Madubuike, O. C."
+  },
+  {
+    "year": 2026,
+    "number": 52,
+    "id": "2026_52",
+    "title": "Operational technology in construction: A cybersecurity taxonomy",
+    "authors": "Sonkor, M. S., & García de Soto, B."
+  },
+  {
+    "year": 2026,
+    "number": 53,
+    "id": "2026_53",
+    "title": "BIM-based graphic instruction: Implications for its integration into architectural drawing education",
+    "authors": "Ramos-Martin, M."
+  },
+  {
+    "year": 2026,
+    "number": 54,
+    "id": "2026_54",
+    "title": "Satellite-based network-level pavement roughness estimation using dual-polarization Sentinel-1 SAR and deep learning",
+    "authors": "Tutul, M. T. E., Abdelaty, A., Madson, A., & Datta, S. D."
+  },
+  {
+    "year": 2026,
+    "number": 55,
+    "id": "2026_55",
+    "title": "From automation to authorship: Computational reasoning and design agency in architectural AI tools",
+    "authors": "Sudhakaran, S., Fu, C., Balodimou, E., Maigari, M., KC, P., & Coates, P."
+  },
+  {
+    "year": 2026,
+    "number": 56,
+    "id": "2026_56",
+    "title": "BIM–digital twin integration for construction safety: Mechanisms, maturity pathways, and socio-technical progression",
+    "authors": "Lan, R., Oyeyipo, T., Awolusi, I., & Langar, S."
+  },
+  {
+    "year": 2026,
+    "number": 57,
+    "id": "2026_57",
+    "title": "Information management under BS EN ISO 19650-2: A cross-case analysis of implementation conditions in UK construction projects",
+    "authors": "Panagiotidou, N., Pitt, M., Lu, Q., & Davidson, S."
+  },
+  {
+    "year": 2026,
+    "number": 58,
+    "id": "2026_58",
+    "title": "Is vibe coding the future? An empirical assessment of LLM generated codes for construction safety",
+    "authors": "Uddin, S M J."
+  },
+  {
+    "year": 2026,
+    "number": 59,
+    "id": "2026_59",
+    "title": "Bridging the standardisation gap: A lifecycle framework for auto-ID IoT integration with BIM in post-disaster reconstruction",
+    "authors": "Abrishami, S., Tak, Y., Shojaei, R., & Kanso, E."
+  },
+  {
+    "year": 2026,
+    "number": 60,
+    "id": "2026_60",
+    "title": "3D gaussian splatting in construction – fundamentals and applications",
+    "authors": "Bartels, N., Riedlinger, U., Toubekis, G., Hagedorn, P., Herbers, P., Pinto da Silva, F., Berta Dohrn, C., Krefft, L., Hoegner, L., Preidel, C., Schäfer, P., Schill, F., & Fuhrmann, A."
+  },
+  {
+    "year": 2026,
+    "number": 61,
+    "id": "2026_61",
+    "title": "An artificial intelligence-based framework for conceptual cost estimation in construction projects",
+    "authors": "Coskun, C., & Besiktepe, D."
+  },
+  {
+    "year": 2026,
+    "number": 62,
+    "id": "2026_62",
+    "title": "Open-source compliance check web application for digital building permits based on a visual programming language",
+    "authors": "Muniz, B., Granja, J., & Azenha, M."
+  },
+  {
+    "year": 2026,
+    "number": 63,
+    "id": "2026_63",
+    "title": "A knowledge graph framework for consistency checking across cost, scheduling, and resource domains in construction projects with LLM-supported semantic linking",
+    "authors": "Cassandro, J., Hagedorn, P., Sigalov, K., Mirarchi, C., Pavan, A., & König, M."
+  },
+  {
+    "year": 2026,
+    "number": 1,
+    "id": "jdtac_v1_1",
+    "title": "Digital twin frameworks for lifecycle monitoring of built assets",
+    "authors": "A. Rahman, L. Chen, and M. Okafor",
+    "collection": "jdtac-v1"
+  },
+  {
+    "year": 2026,
+    "number": 2,
+    "id": "jdtac_v1_2",
+    "title": "Interoperable BIM data exchange for multi-disciplinary coordination",
+    "authors": "S. Novak, J. Patel, and E. Moretti",
+    "collection": "jdtac-v1"
+  },
+  {
+    "year": 2026,
+    "number": 3,
+    "id": "jdtac_v1_3",
+    "title": "Machine learning applications for construction safety and risk prediction",
+    "authors": "D. Mensah, P. Kowalski, and H. Al-Sayed",
+    "collection": "jdtac-v1"
+  },
+  {
+    "year": 2026,
+    "number": 4,
+    "id": "jdtac_v1_4",
+    "title": "Scan-to-BIM workflows for heritage documentation and retrofit planning",
+    "authors": "F. Haddad, R. Silva, and T. Bennett",
+    "collection": "jdtac-v1"
+  },
+  {
+    "year": 2026,
+    "number": 5,
+    "id": "jdtac_v1_5",
+    "title": "Generative design optimization for low-carbon building envelopes",
+    "authors": "J. Park, N. Ibrahim, and K. Johansson",
+    "collection": "jdtac-v1"
+  },
+  {
+    "year": 2026,
+    "number": 6,
+    "id": "jdtac_v1_6",
+    "title": "Common data environment implementation for public infrastructure delivery",
+    "authors": "L. Müller, C. Santos, and R. Alvarez",
+    "collection": "jdtac-v1"
+  }
+]

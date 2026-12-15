@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin | Journal of Digital Transformations in Architecture and Construction</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .admin-gate{max-width:520px;margin:0 auto}
+    .admin-form label{display:block;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#334355;margin:0 0 6px}
+    .admin-form input[type="password"],.admin-form input[type="text"],.admin-form select{
+      width:100%;padding:10px 12px;border:1px solid #ccd8e5;border-radius:4px;font:inherit;font-size:14px;background:#fff;margin-bottom:14px;
+    }
+    .admin-form input:focus,.admin-form select:focus{outline:2px solid #d7e8f5;border-color:#8fb4d3}
+    .admin-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .admin-msg{margin-top:12px;padding:12px 14px;border-radius:4px;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:14px;display:none}
+    .admin-msg.ok{display:block;background:#eef7f0;border:1px solid #cfe3d3;color:#2f5f3a}
+    .admin-msg.err{display:block;background:#fbf1f1;border:1px solid #ebd2d2;color:#8a2f2f}
+    .admin-msg.info{display:block;background:#f3f8fc;border:1px solid #d6e6f2;color:#2f5673}
+    .paper-pick-list{max-height:320px;overflow:auto;border:1px solid #dbe3ee;border-radius:4px;background:#fff;margin-bottom:14px}
+    .paper-pick{padding:10px 12px;border-bottom:1px solid #edf1f5;cursor:pointer;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px}
+    .paper-pick:last-child{border-bottom:none}
+    .paper-pick:hover{background:#f5f9fc}
+    .paper-pick.selected{background:#eaf3f9;border-left:4px solid #1f5f8b;padding-left:8px}
+    .paper-pick .pp-id{font-weight:700;color:#1f5f8b;margin-right:8px}
+    .paper-pick .pp-title{color:#2f3f52}
+    .paper-pick .pp-meta{display:block;color:#6a7785;font-size:12px;margin-top:3px}
+    .upload-box{border:1px dashed #bfd3e4;background:#f8fbfe;border-radius:6px;padding:18px;margin:14px 0}
+    .upload-box input[type="file"]{margin-top:8px;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:14px}
+    .status-pill{display:inline-block;padding:4px 9px;border-radius:20px;font-size:12px;font-weight:700;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+    .status-pill.missing{background:#f8f1ee;color:#8a4a2f;border:1px solid #ecd7cf}
+    .status-pill.available{background:#eef7f0;color:#2f5f3a;border:1px solid #cfe3d3}
+    .admin-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px}
+    .muted-sm{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:#5f6b7a}
+    .hidden{display:none !important}
+    @media (max-width:720px){.admin-row{grid-template-columns:1fr}}
+  </style>
+</head>
+<body data-page="admin">
+  <div class="topbar">
+    <div class="container">
+      <div>International peer-reviewed open-access journal</div>
+      <div class="topbar-links">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="masthead">
+        <a class="logo-mark" href="index.html" aria-label="JDTAC home">
+          <img src="assets/img/journal-icon.jpg" alt="Journal of Digital Transformations in Architecture and Construction logo" width="112" height="112">
+        </a>
+        <div>
+          <div class="journal-kicker">Academic Journal</div>
+          <h1 class="journal-title">Journal of Digital Transformations in Architecture and Construction</h1>
+          <p class="journal-subtitle">Research on digital methods, data, and technologies for the built environment.</p>
+        </div>
+        <div class="masthead-meta">
+          <strong>Peer Reviewed</strong>
+          Online publication
+          <span class="issn">ISSN: 0000-0000 (pending)</span>
+        </div>
+      </div>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <div class="container nav-row">
+        <ul class="nav-links">
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="about.html" data-nav="about">About</a></li>
+          <li><a href="current-issue.html" data-nav="issue">Current Issue</a></li>
+          <li><a href="archives.html" data-nav="archives">Archives</a></li>
+          <li><a href="for-authors.html" data-nav="authors">For Authors</a></li>
+          <li><a href="editorial-board.html" data-nav="board">Editorial Board</a></li>
+          <li><a href="contact.html" data-nav="contact">Contact</a></li>
+        </ul>
+        <div class="nav-search"><span class="muted">Admin</span></div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Admin</div>
+      <h2>Admin &mdash; Upload Article PDF</h2>
+      <p>Upload the PDF file for an article. After upload, the “Download full text” button on the site will download this file.</p>
+    </div>
+  </div>
+
+  <main class="content-wrap">
+    <div class="container grid">
+      <div class="main-col">
+        <div class="card card-pad admin-gate" id="gateCard">
+          <h2 class="section-title">Admin Access</h2>
+          <p class="muted-sm" style="margin-top:0;">Enter the admin password to continue.</p>
+          <div class="admin-form">
+            <label for="adminPass">Password</label>
+            <input id="adminPass" type="password" placeholder="Admin password">
+            <div class="admin-actions">
+              <button class="btn btn-primary" id="loginBtn" type="button">Sign in</button>
+            </div>
+            <div id="gateMsg" class="admin-msg"></div>
+          </div>
+        </div>
+
+        <div class="card card-pad hidden" id="adminCard">
+          <h2 class="section-title">Upload PDF for an Article</h2>
+
+          <div class="admin-form">
+            <div class="admin-row">
+              <div>
+                <label for="repoOwner">GitHub owner / organization</label>
+                <input id="repoOwner" type="text" value="digital-transformation-AEC">
+              </div>
+              <div>
+                <label for="repoName">Repository name</label>
+                <input id="repoName" type="text" value="JDTAC">
+              </div>
+            </div>
+            <div class="admin-row">
+              <div>
+                <label for="repoBranch">Branch</label>
+                <input id="repoBranch" type="text" value="main">
+              </div>
+              <div>
+                <label for="ghToken">GitHub Personal Access Token (PAT)</label>
+                <input id="ghToken" type="password" placeholder="ghp_... (kept in this browser session only)">
+              </div>
+            </div>
+            <p class="muted-sm" style="margin-top:-6px;">The token is used only from your browser to upload the file to GitHub. It is not stored on the server.</p>
+
+            <label for="paperSearchAdmin">Find article (by title, author, year, or number)</label>
+            <input id="paperSearchAdmin" type="text" placeholder="e.g. 2024, BIM, digital twin, author name...">
+
+            <div class="paper-pick-list" id="paperPickList" aria-label="Articles"></div>
+
+            <div class="upload-box">
+              <div class="muted-sm"><strong>Selected article:</strong> <span id="selectedLabel">None</span></div>
+              <div class="muted-sm" style="margin-top:6px;"><strong>Target file:</strong> <span id="targetPath">papers/&lt;select-article&gt;.pdf</span></div>
+              <div class="muted-sm" style="margin-top:6px;"><strong>Current file status:</strong> <span id="fileStatus" class="status-pill missing">Not checked</span></div>
+              <label for="pdfFile" style="margin-top:14px;">Select PDF file</label>
+              <input id="pdfFile" type="file" accept="application/pdf,.pdf">
+            </div>
+
+            <div class="admin-actions">
+              <button class="btn btn-primary" id="uploadBtn" type="button">Upload PDF to GitHub</button>
+              <button class="btn btn-outline" id="checkBtn" type="button">Check current file</button>
+              <a class="btn btn-outline" id="openFileBtn" href="#" target="_blank" rel="noopener" style="display:none;">Open current PDF</a>
+            </div>
+            <div id="uploadMsg" class="admin-msg"></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="card card-pad">
+          <h3 class="widget-title">How it works</h3>
+          <ul class="fact-list">
+            <li><strong>1.</strong> Select the article.</li>
+            <li><strong>2.</strong> Choose the PDF file from your computer.</li>
+            <li><strong>3.</strong> Enter a GitHub token that has write access to the repository.</li>
+            <li><strong>4.</strong> Click “Upload PDF to GitHub”.</li>
+          </ul>
+          <p class="note" style="margin-top:12px;">The file is saved as <code>papers/&lt;paper-id&gt;.pdf</code> in the repository. The website’s “Download full text” button points to this file.</p>
+        </div>
+        <div class="card card-pad">
+          <h3 class="widget-title">Token note</h3>
+          <p class="note mb-0">Use a fine-grained PAT with <strong>Contents: Read and write</strong> permission for this repository (or a classic token with <code>repo</code> scope). The token stays in your browser session only.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Journal of Digital Transformations in Architecture and Construction</h4>
+          <p>An international, peer-reviewed, open-access journal dedicated to research on digital transformation in architecture, engineering, and construction.</p>
+          <p>&copy; 2026 JDTAC. Published under a Creative Commons Attribution 4.0 International License.</p>
+        </div>
+        <div>
+          <h4>Browse</h4>
+          <ul>
+            <li><a href="current-issue.html">Current Issue</a></li>
+            <li><a href="archives.html">Archives</a></li>
+            <li><a href="about.html">About the Journal</a></li>
+            <li><a href="editorial-board.html">Editorial Board</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Authors</h4>
+          <ul>
+            <li><a href="for-authors.html">Submission Guidelines</a></li>
+            <li><a href="for-authors.html#review">Peer Review</a></li>
+            <li><a href="for-authors.html#ethics">Publication Ethics</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:editor@jdtac.org">editor@jdtac.org</a></li>
+            <li><a href="contact.html">Contact Page</a></li>
+            <li><a href="admin.html">Admin</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>ISSN: 0000-0000 (pending) &middot; Online</span>
+        <span>Built as a static academic journal website template.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>
